@@ -591,3 +591,32 @@ footer { padding: var(--s5) 0; border-top: 1px solid var(--line-soft); }
   padding-left: env(safe-area-inset-left);
   padding-right: env(safe-area-inset-right);
 }
+
+/* планка «чего не обещаю» в секции «как я работаю» */
+.refusal {
+  margin-top: var(--s5);
+  padding-top: var(--s3);
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px var(--s3);
+}
+.refusal-mark {
+  font-family: Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.refusal p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 78ch;
+}
+@media (max-width: 700px) {
+  .refusal { flex-direction: column; gap: 6px; }
+}
