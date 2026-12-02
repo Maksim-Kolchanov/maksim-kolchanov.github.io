@@ -331,10 +331,6 @@ h2 {
   transition: border-color .18s ease;
 }
 .dir:hover { border-color: var(--line-hover); }
-.dir .num {
-  font-family: Georgia, serif; font-size: 13px; letter-spacing: 0.12em;
-  color: var(--accent); display: block; margin-bottom: var(--s2);
-}
 .dir h3 { font-size: var(--fs-h4); font-weight: 600; margin-bottom: var(--s1); }
 .dir p { color: var(--text-3); font-size: 15px; }
 .dir ul { list-style: none; margin-top: var(--s3); display: grid; gap: 6px; }
@@ -450,7 +446,6 @@ h2 {
   font-size: 12px; line-height: 1.45; color: var(--muted);
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px;
 }
-.workspace figcaption .fig { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 
 /* ── принципы: тихая полоса, 5 равных колонок ── */
 .principles { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s3); }
