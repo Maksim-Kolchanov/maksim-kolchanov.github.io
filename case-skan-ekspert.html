@@ -9,17 +9,25 @@
 <meta property="og:description" content="Витрина проверок объекта с ценами, оплатой и отчётом — внутри мессенджера MAX. Клиент видит каталог, платит и получает PDF, не выходя из приложения.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"||t==="dark"?t:(window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
+<script src="assets/theme.js" defer></script>
 </head>
 <body>
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="index.html">Максим Колчанов<span>.</span></a>
-    <nav class="topnav">
+    <div class="topbar-right">
+      <nav class="topnav">
       <a href="index.html#projects">Проекты</a>
       <a href="index.html#book">Книга</a>
       <a href="index.html#approach">Как работаю</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Переключить тему">
+        <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 <section class="case-head">
