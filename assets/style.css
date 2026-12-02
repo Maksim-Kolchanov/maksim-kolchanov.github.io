@@ -192,7 +192,7 @@ html[data-theme="light"] .theme-toggle .ico-moon { display: block; }
 
 /* ── hero: единственная фигура первого экрана ── */
 .hero {
-  padding: var(--s8) 0 var(--s7);
+  padding: var(--s6) 0 var(--s7);
   /* свет вокруг фигуры: тёплый ореол под тон лица и холодный под тон фона фото */
   background: var(--grad-hero);
 }
@@ -205,9 +205,9 @@ html[data-theme="light"] .theme-toggle .ico-moon { display: block; }
   column-gap: var(--s5); row-gap: var(--s3);
   align-items: start;
 }
-.hero-head { grid-area: head; min-width: 0; padding-top: var(--s2); }
+.hero-head { grid-area: head; min-width: 0; }
 .hero-body { grid-area: body; min-width: 0; }
-.hero-grid .portrait { grid-area: portrait; align-self: center; justify-self: end; width: 100%; max-width: 400px; }
+.hero-grid .portrait { grid-area: portrait; align-self: start; justify-self: end; width: 100%; max-width: 400px; }
 
 .eyebrow {
   display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2);
@@ -233,19 +233,6 @@ h1.name {
   margin-bottom: var(--s3);
 }
 .intro { max-width: 58ch; color: var(--muted); font-size: var(--fs-base); }
-
-/* три линии — одна строка с разделителями, а не колонки */
-.lines {
-  margin-top: var(--s5);
-  display: grid; gap: 14px;
-  padding-top: var(--s3); border-top: 1px solid var(--line);
-}
-.line-item { display: grid; grid-template-columns: 168px 1fr; gap: var(--s2); align-items: baseline; }
-.line-item .label {
-  font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);
-  white-space: nowrap;
-}
-.line-item .text { font-size: 15.5px; color: var(--text-3); }
 
 /* портрет: паспарту в тон фона снимка, подпись внутри рамки */
 .portrait {
@@ -570,7 +557,7 @@ footer { padding: var(--s5) 0; border-top: 1px solid var(--line-soft); }
 
 /* ── адаптив ── */
 @media (max-width: 1000px) {
-  .hero { padding: var(--s7) 0 var(--s6); }
+  .hero { padding: var(--s6) 0 var(--s6); }
   section.block { padding: var(--s7) 0; }
   .hero-grid {
     grid-template-columns: 1fr;
@@ -612,8 +599,6 @@ footer { padding: var(--s5) 0; border-top: 1px solid var(--line-soft); }
   .metric .value { font-size: 30px; }
   .metric .note, .principle p { font-size: 14px; }
   .dirs, .principles, .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
-  .lines { gap: 12px; }
-  .line-item { grid-template-columns: 1fr; gap: 3px; }
   .fact { font-size: 14px; grid-template-columns: 96px 1fr; }
   .hero-jump { width: 100%; justify-content: center; }
   .invite { flex-direction: column; align-items: flex-start; gap: var(--s2); }
