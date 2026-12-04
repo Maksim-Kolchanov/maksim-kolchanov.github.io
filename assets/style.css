@@ -135,11 +135,11 @@ html[data-theme="light"] {
   --glass-blur: blur(24px) saturate(150%);
   --glass-shadow: 0 24px 48px -28px rgba(40, 32, 12, 0.35), 0 8px 20px -14px rgba(40, 32, 12, 0.22);
   --accent-text: #8f1f31;
-  --accent-glass: rgba(199, 59, 59, 0.10);
-  --accent-glass-2: rgba(199, 59, 59, 0.06);
-  --accent-glass-hover: rgba(199, 59, 59, 0.16);
+  --accent-glass: rgba(143, 31, 49, 0.10);
+  --accent-glass-2: rgba(143, 31, 49, 0.06);
+  --accent-glass-hover: rgba(143, 31, 49, 0.16);
   --accent-glass-border: rgba(143, 31, 49, 0.35);
-  --ambient-1: rgba(199, 59, 59, 0.07);
+  --ambient-1: rgba(143, 31, 49, 0.07);
   --ambient-2: rgba(126, 137, 150, 0.10);
   --grad-hero:
     radial-gradient(60% 90% at 14% 96%, rgba(143, 31, 49, 0.13), transparent 62%),
@@ -391,7 +391,7 @@ h2 {
   background: linear-gradient(90deg, transparent, var(--glass-border-strong), transparent);
   opacity: .9;
 }
-.dir:hover { transform: translateY(-3px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 60px -18px rgba(199, 59, 59, 0.35); }
+.dir:hover { transform: translateY(-3px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 60px -18px rgba(143, 31, 49, 0.35); }
 .dir h3 { font-size: var(--fs-h4); font-weight: 600; margin-bottom: var(--s1); }
 .dir p { color: var(--text-3); font-size: 15px; }
 .dir ul { list-style: none; margin-top: var(--s3); display: grid; gap: 6px; }
@@ -420,7 +420,7 @@ h2 {
   box-shadow: var(--glass-highlight), var(--glass-shadow);
   transition: border-color .2s var(--ease-out), transform .25s var(--ease-out), background .2s var(--ease-out), box-shadow .25s var(--ease-out);
 }
-.card:hover { transform: translateY(-2px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 44px -14px rgba(199, 59, 59, 0.30); }
+.card:hover { transform: translateY(-2px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 44px -14px rgba(143, 31, 49, 0.30); }
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s2); }
 .kicker {
   font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent);
