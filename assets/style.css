@@ -57,7 +57,6 @@
     radial-gradient(1150px 620px at 76% 22%, rgba(242, 85, 111, 0.055), transparent 70%),
     radial-gradient(900px 520px at 8% 86%, rgba(126, 137, 150, 0.055), transparent 72%),
     radial-gradient(80% 55% at 50% -8%, rgba(255, 255, 255, 0.035), transparent 70%);
-  --grad-section: linear-gradient(180deg, #171a1f 0%, #14161a 100%);
   --grad-card: linear-gradient(180deg, #242933 0%, #1c2027 100%);
   --grad-chip: linear-gradient(180deg, #22262d 0%, #1b1f25 100%);
   --grad-portrait: linear-gradient(180deg, #191d21 0%, #0e1013 100%);
@@ -144,7 +143,6 @@ html[data-theme="light"] {
     radial-gradient(1150px 620px at 76% 22%, rgba(143, 31, 49, 0.09), transparent 70%),
     radial-gradient(900px 520px at 8% 86%, rgba(126, 137, 150, 0.10), transparent 72%),
     radial-gradient(80% 55% at 50% -8%, rgba(255, 255, 255, 0.70), transparent 70%);
-  --grad-section: linear-gradient(180deg, #efece3 0%, #f6f4ef 100%);
   --grad-card: linear-gradient(180deg, #ffffff 0%, #faf7f0 100%);
   --grad-chip: linear-gradient(180deg, #ffffff 0%, #f2eee4 100%);
   --grad-portrait: linear-gradient(180deg, #f2eee5 0%, #e3ded1 100%);
@@ -331,8 +329,8 @@ h1.name {
 
 /* ── секции: воздух вместо линий, метка как якорь ── */
 section.block { padding: var(--s7) 0; }
-section.block + section.block { border-top: 1px solid var(--line-soft); }
-#projects { background: var(--grad-section); }
+section.block + section.block { border-top: 1px solid var(--line-hover); }
+#projects { background: linear-gradient(180deg, #20242a 0%, #14161a 100%); }
 
 .section-head { margin-bottom: var(--s4); max-width: 74ch; }
 #projects .section-head { margin-bottom: var(--s3); }
