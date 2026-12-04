@@ -14,6 +14,7 @@
      Роль токена одна в обеих темах: accent — цвет текста и меток, accent-fill — заливка
      кнопок (на ней всегда accent-ink), accent-edge — граница золотых элементов. */
   color-scheme: dark;
+  --projects-bg: linear-gradient(180deg, #20242a 0%, #14161a 100%);
   --bg: #14161a;
   --surface: #1a1d22;
   --surface-2: #21252b;
@@ -102,6 +103,7 @@
    (5,68:1 на фоне), заливка кнопок остаётся золотой с тёмными буквами (8,04:1). */
 html[data-theme="light"] {
   color-scheme: light;
+  --projects-bg: linear-gradient(180deg, #fffdf8 0%, #f6f4ef 100%);
   --bg: #f6f4ef;
   --surface: #fffdf8;
   --surface-2: #efece3;
@@ -331,7 +333,7 @@ h1.name {
 /* ── секции: воздух вместо линий, метка как якорь ── */
 section.block { padding: var(--s7) 0; }
 section.block + section.block { border-top: 1px solid var(--line-hover); }
-#projects { background: linear-gradient(180deg, #20242a 0%, #14161a 100%); }
+#projects { background: var(--projects-bg); }
 
 .section-head { margin-bottom: var(--s4); max-width: 74ch; }
 #projects .section-head { margin-bottom: var(--s3); }
