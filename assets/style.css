@@ -25,18 +25,18 @@
   --text-2: #d3d0c9;
   --text-3: #b2afa7;
   --muted: #a6a29a;
-  --accent: #c73b3b;
-  --accent-hover: #dd5f5f;
-  --accent-fill: #c73b3b;
+  --accent: #a83030;
+  --accent-hover: #c94a4a;
+  --accent-fill: #a83030;
   --accent-ink: #ffffff;
-  --accent-edge: #c73b3b;
-  --accent-edge-soft: rgba(199, 59, 59, 0.26);
-  --accent-soft: rgba(199, 59, 59, 0.14);
-  --accent-glow: 0 10px 26px -8px rgba(199, 59, 59, 0.34);
-  --accent-glow-hover: 0 16px 38px -10px rgba(199, 59, 59, 0.46);
+  --accent-edge: #a83030;
+  --accent-edge-soft: rgba(168, 48, 48, 0.26);
+  --accent-soft: rgba(168, 48, 48, 0.14);
+  --accent-glow: 0 10px 26px -8px rgba(168, 48, 48, 0.34);
+  --accent-glow-hover: 0 16px 38px -10px rgba(168, 48, 48, 0.46);
   --hair-high: rgba(255, 255, 255, 0.07);
   --card-border: rgba(255, 255, 255, 0.08);
-  --card-hover-border: rgba(199, 59, 59, 0.22);
+  --card-hover-border: rgba(168, 48, 48, 0.22);
   --glass: rgba(16, 18, 22, 0.55);
   /* матовое стекло: полупрозрачная поверхность + размытие + светлая кромка + верхний блик */
   --glass-surface: rgba(255, 255, 255, 0.045);
@@ -48,22 +48,22 @@
   --glass-blur: blur(24px) saturate(160%);
   --glass-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.75), 0 8px 20px -12px rgba(0, 0, 0, 0.55);
   --accent-text: #eceae5;
-  --accent-glass: rgba(199, 59, 59, 0.16);
-  --accent-glass-2: rgba(199, 59, 59, 0.10);
-  --accent-glass-hover: rgba(199, 59, 59, 0.26);
-  --accent-glass-border: rgba(199, 59, 59, 0.42);
-  --ambient-1: rgba(199, 59, 59, 0.10);
+  --accent-glass: rgba(168, 48, 48, 0.16);
+  --accent-glass-2: rgba(168, 48, 48, 0.10);
+  --accent-glass-hover: rgba(168, 48, 48, 0.26);
+  --accent-glass-border: rgba(168, 48, 48, 0.42);
+  --ambient-1: rgba(168, 48, 48, 0.10);
   --ambient-2: rgba(126, 137, 150, 0.07);
   --grad-hero:
-    radial-gradient(60% 90% at 14% 96%, rgba(199, 59, 59, 0.075), transparent 62%),
-    radial-gradient(1150px 620px at 76% 22%, rgba(199, 59, 59, 0.055), transparent 70%),
+    radial-gradient(60% 90% at 14% 96%, rgba(168, 48, 48, 0.075), transparent 62%),
+    radial-gradient(1150px 620px at 76% 22%, rgba(168, 48, 48, 0.055), transparent 70%),
     radial-gradient(900px 520px at 8% 86%, rgba(126, 137, 150, 0.055), transparent 72%),
     radial-gradient(80% 55% at 50% -8%, rgba(255, 255, 255, 0.035), transparent 70%);
   --grad-card: linear-gradient(180deg, #242933 0%, #1c2027 100%);
   --grad-chip: linear-gradient(180deg, #22262d 0%, #1b1f25 100%);
   --grad-portrait: linear-gradient(180deg, #191d21 0%, #0e1013 100%);
-  --halo: radial-gradient(closest-side, rgba(199, 59, 59, 0.15), transparent 72%);
-  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(199, 59, 59, 0.10), transparent 62%);
+  --halo: radial-gradient(closest-side, rgba(168, 48, 48, 0.15), transparent 72%);
+  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(168, 48, 48, 0.10), transparent 62%);
   /* кадр снимка не зависит от темы: фото тёмное в обеих */
   --vignette: inset 0 0 56px rgba(8, 9, 11, 0.55), inset 0 0 120px rgba(8, 9, 11, 0.22);
   --photo-shade: linear-gradient(180deg, rgba(12, 13, 15, 0) 62%, rgba(12, 13, 15, 0.55) 100%);
@@ -72,7 +72,7 @@
   /* шкала высот: ступень задаётся светлотой + кромкой, тень только поддерживает */
   --e1: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 2px 4px rgba(0, 0, 0, 0.45), 0 8px 20px -12px rgba(0, 0, 0, 0.50);
   --e2: inset 0 1px 0 rgba(255, 255, 255, 0.065), 0 6px 20px -8px rgba(0, 0, 0, 0.55);
-  --e3: inset 0 1px 0 rgba(255, 255, 255, 0.075), 0 18px 40px -14px rgba(0, 0, 0, 0.65), 0 8px 24px -10px rgba(199, 59, 59, 0.14);
+  --e3: inset 0 1px 0 rgba(255, 255, 255, 0.075), 0 18px 40px -14px rgba(0, 0, 0, 0.65), 0 8px 24px -10px rgba(168, 48, 48, 0.14);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in: cubic-bezier(0.64, 0, 0.78, 0);
 
