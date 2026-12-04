@@ -27,7 +27,7 @@
   --muted: #a6a29a;
   --accent: #a83030;
   --accent-hover: #c94a4a;
-  --accent-fill: #a83030;
+  --accent-fill: #8f1f31;
   --accent-ink: #ffffff;
   --accent-edge: #a83030;
   --accent-edge-soft: rgba(168, 48, 48, 0.26);
@@ -116,7 +116,7 @@ html[data-theme="light"] {
   --muted: #5d594f;
   --accent: #a83030;
   --accent-hover: #c94a4a;
-  --accent-fill: #a83030;
+  --accent-fill: #8f1f31;
   --accent-ink: #ffffff;
   --accent-edge: #a83030;
   --accent-edge-soft: rgba(168, 48, 48, 0.34);
@@ -453,8 +453,8 @@ h2 {
 /* мягкий переход к проектам из первого экрана */
 .hero-jump {
   display: inline-flex; align-items: center; gap: 10px; margin-top: 0;
-  font-size: 15.5px; font-weight: 600; color: var(--accent-text);
-  background: linear-gradient(180deg, var(--accent-glass), var(--accent-glass-2));
+  font-size: 15.5px; font-weight: 600; color: var(--accent-ink);
+  background: var(--accent-fill);
   border: 1px solid var(--accent-glass-border); border-radius: var(--radius-sm);
   padding: 14px 26px;
   backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
@@ -462,7 +462,7 @@ h2 {
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   transition: filter .18s var(--ease), transform .18s var(--ease), box-shadow .18s var(--ease);
 }
-.hero-jump span { color: var(--accent-text); transition: transform .16s; }
+.hero-jump span { color: var(--accent-ink); transition: transform .16s; }
 .hero-jump:hover { filter: brightness(1.12); transform: translateY(-1px); box-shadow: var(--glass-highlight), var(--accent-glow-hover); }
 .hero-jump:hover span { transform: translateX(3px); }
 .card .more::after { content: "→"; transition: transform .18s ease; }
@@ -527,8 +527,8 @@ h2 {
 .btn {
   display: inline-flex; align-items: center; gap: 10px;
   margin-top: var(--s4); padding: 13px 25px;
-  background: linear-gradient(180deg, var(--accent-glass), var(--accent-glass-2));
-  color: var(--accent-text); font-weight: 600; font-size: 15.5px;
+  background: var(--accent-fill);
+  color: var(--accent-ink); font-weight: 600; font-size: 15.5px;
   border: 1px solid var(--accent-glass-border); border-radius: var(--radius-sm);
   backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%);
   box-shadow: var(--glass-highlight), var(--accent-glow);
