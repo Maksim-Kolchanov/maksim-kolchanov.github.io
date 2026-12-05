@@ -39,7 +39,7 @@
   --card-hover-border: rgba(168, 48, 48, 0.22);
   --glass: rgba(16, 18, 22, 0.55);
   /* матовое стекло: полупрозрачная поверхность + размытие + светлая кромка + верхний блик */
-  --glass-veil: linear-gradient(165deg, rgba(255, 255, 255, .075) 0%, rgba(255, 255, 255, .018) 52%, rgba(255, 255, 255, .05) 100%);
+  --glass-veil: linear-gradient(165deg, rgba(143, 31, 49, 0.10) 0%, rgba(143, 31, 49, 0.03) 52%, rgba(143, 31, 49, 0.07) 100%);
   --glass-surface: rgba(255, 255, 255, 0.045);
   --glass-surface-2: rgba(255, 255, 255, 0.075);
   --glass-veil: linear-gradient(165deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.018) 52%, rgba(255, 255, 255, 0.05) 100%);
@@ -128,11 +128,11 @@ html[data-theme="light"] {
   --card-border: rgba(24, 20, 10, 0.13);
   --card-hover-border: rgba(168, 48, 48, 0.38);
   --glass: rgba(246, 244, 239, 0.62);
-  --glass-veil: linear-gradient(165deg, rgba(255, 255, 255, .075) 0%, rgba(255, 255, 255, .018) 52%, rgba(255, 255, 255, .05) 100%);
+  --glass-veil: linear-gradient(165deg, rgba(143, 31, 49, 0.10) 0%, rgba(143, 31, 49, 0.03) 52%, rgba(143, 31, 49, 0.07) 100%);
   --glass-surface: rgba(255, 255, 255, 0.58);
   --glass-surface-2: rgba(255, 255, 255, 0.75);
-  --glass-border: rgba(255, 255, 255, 0.85);
-  --glass-border-strong: rgba(255, 255, 255, 0.95);
+  --glass-border: rgba(143, 31, 49, 0.35);
+  --glass-border-strong: rgba(143, 31, 49, 0.5);
   --glass-highlight: inset 0 1px 0 #ffffff;
   --glass-blur: blur(24px) saturate(150%);
   --glass-shadow: 0 24px 48px -28px rgba(40, 32, 12, 0.35), 0 8px 20px -14px rgba(40, 32, 12, 0.22);
