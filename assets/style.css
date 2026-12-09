@@ -674,7 +674,7 @@ footer a { color: var(--accent); text-decoration: underline; }
   .metric:nth-child(n+3) { border-top: 1px solid var(--line-soft); }
   .dirs { grid-template-columns: 1fr 1fr; }
   .principles { grid-template-columns: 1fr 1fr; }
-  .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr 1fr; }
+  .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
   .contact-grid, .case-body { grid-template-columns: 1fr; gap: var(--s4); }
   .case-side { position: static; }
   /* на телефоне меню не исчезает: остаются две ключевые ссылки */
@@ -759,9 +759,9 @@ footer a { color: var(--accent); text-decoration: underline; }
 @media (min-width: 1900px) { :root { --max: 1360px; } }
 @media (min-width: 2200px) { :root { --max: 1520px; } }
 @media (min-width: 2600px) { :root { --max: 1680px; } }
-/* 701–1023: две колонки; от 1024 — три в ряд, как выдача новостроек */
-@media (max-width: 1023px) and (min-width: 701px) {
-  #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr 1fr; }
+/* от 1024 — три карточки в ряд; ниже — по одной, во всю ширину */
+@media (max-width: 1023px) {
+  .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
 }
 
 /* тач-цели: минимум 44 px по высоте — палец не должен промахиваться */
