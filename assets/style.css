@@ -25,22 +25,21 @@
   --text-2: #d3d0c9;
   --text-3: #b2afa7;
   --muted: #a6a29a;
-  --accent: #e86a6a;
-  --accent-hover: #f08080;
-  --accent-fill: #8f1f31;
-  --accent-ink: #ffffff;
-  --accent-edge: #e86a6a;
-  --accent-edge-soft: rgba(168, 48, 48, 0.26);
-  --accent-soft: rgba(168, 48, 48, 0.14);
-  --accent-glow: 0 10px 26px -8px rgba(168, 48, 48, 0.34);
-  --accent-glow-hover: 0 16px 38px -10px rgba(168, 48, 48, 0.46);
+  --accent: #cfa73c;
+  --accent-hover: #e0bb55;
+  --accent-fill: #cfa73c;
+  --accent-ink: #1a1608;
+  --accent-edge: #cfa73c;
+  --accent-edge-soft: rgba(207, 167, 60, 0.26);
+  --accent-soft: rgba(207, 167, 60, 0.14);
+  --accent-glow: 0 10px 26px -8px rgba(207, 167, 60, 0.34);
+  --accent-glow-hover: 0 16px 38px -10px rgba(207, 167, 60, 0.46);
   --hair-high: rgba(255, 255, 255, 0.07);
   --card-border: rgba(255, 255, 255, 0.08);
-  --card-hover-border: rgba(168, 48, 48, 0.22);
+  --card-hover-border: rgba(207, 167, 60, 0.22);
   --glass: rgba(16, 18, 22, 0.55);
   /* матовое стекло: полупрозрачная поверхность + размытие + светлая кромка + верхний блик */
-  --glass-veil: linear-gradient(165deg, rgba(143, 31, 49, 0.10) 0%, rgba(143, 31, 49, 0.03) 52%, rgba(143, 31, 49, 0.07) 100%);
-  --glass-surface: rgba(255, 255, 255, 0.045);
+    --glass-surface: rgba(255, 255, 255, 0.045);
   --glass-surface-2: rgba(255, 255, 255, 0.075);
   --glass-veil: linear-gradient(165deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.018) 52%, rgba(255, 255, 255, 0.05) 100%);
   --glass-border: rgba(255, 255, 255, 0.10);
@@ -49,22 +48,22 @@
   --glass-blur: blur(24px) saturate(160%);
   --glass-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.75), 0 8px 20px -12px rgba(0, 0, 0, 0.55);
   --accent-text: #eceae5;
-  --accent-glass: rgba(168, 48, 48, 0.16);
-  --accent-glass-2: rgba(168, 48, 48, 0.10);
-  --accent-glass-hover: rgba(168, 48, 48, 0.26);
-  --accent-glass-border: rgba(168, 48, 48, 0.42);
-  --ambient-1: rgba(168, 48, 48, 0.10);
+  --accent-glass: rgba(207, 167, 60, 0.16);
+  --accent-glass-2: rgba(207, 167, 60, 0.10);
+  --accent-glass-hover: rgba(207, 167, 60, 0.26);
+  --accent-glass-border: rgba(207, 167, 60, 0.42);
+  --ambient-1: rgba(207, 167, 60, 0.10);
   --ambient-2: rgba(126, 137, 150, 0.07);
   --grad-hero:
-    radial-gradient(60% 90% at 14% 96%, rgba(168, 48, 48, 0.075), transparent 62%),
-    radial-gradient(1150px 620px at 76% 22%, rgba(168, 48, 48, 0.055), transparent 70%),
+    radial-gradient(60% 90% at 14% 96%, rgba(207, 167, 60, 0.075), transparent 62%),
+    radial-gradient(1150px 620px at 76% 22%, rgba(207, 167, 60, 0.055), transparent 70%),
     radial-gradient(900px 520px at 8% 86%, rgba(126, 137, 150, 0.055), transparent 72%),
     radial-gradient(80% 55% at 50% -8%, rgba(255, 255, 255, 0.035), transparent 70%);
   --grad-card: linear-gradient(180deg, #242933 0%, #1c2027 100%);
   --grad-chip: linear-gradient(180deg, #22262d 0%, #1b1f25 100%);
   --grad-portrait: linear-gradient(180deg, #191d21 0%, #0e1013 100%);
-  --halo: radial-gradient(closest-side, rgba(168, 48, 48, 0.15), transparent 72%);
-  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(168, 48, 48, 0.10), transparent 62%);
+  --halo: radial-gradient(closest-side, rgba(207, 167, 60, 0.15), transparent 72%);
+  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(207, 167, 60, 0.10), transparent 62%);
   /* кадр снимка не зависит от темы: фото тёмное в обеих */
   --vignette: inset 0 0 56px rgba(8, 9, 11, 0.55), inset 0 0 120px rgba(8, 9, 11, 0.22);
   --photo-shade: linear-gradient(180deg, rgba(12, 13, 15, 0) 62%, rgba(12, 13, 15, 0.55) 100%);
@@ -73,7 +72,7 @@
   /* шкала высот: ступень задаётся светлотой + кромкой, тень только поддерживает */
   --e1: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 2px 4px rgba(0, 0, 0, 0.45), 0 8px 20px -12px rgba(0, 0, 0, 0.50);
   --e2: inset 0 1px 0 rgba(255, 255, 255, 0.065), 0 6px 20px -8px rgba(0, 0, 0, 0.55);
-  --e3: inset 0 1px 0 rgba(255, 255, 255, 0.075), 0 18px 40px -14px rgba(0, 0, 0, 0.65), 0 8px 24px -10px rgba(168, 48, 48, 0.14);
+  --e3: inset 0 1px 0 rgba(255, 255, 255, 0.075), 0 18px 40px -14px rgba(0, 0, 0, 0.65), 0 8px 24px -10px rgba(207, 167, 60, 0.14);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in: cubic-bezier(0.64, 0, 0.78, 0);
 
@@ -100,8 +99,8 @@
 }
 
 
-/* Светлая тема: та же палитра, вывернутая по светлоте. Красный как текст темнеет до бордового,
-   заливка кнопок остаётся тёмно-красной с белыми буквами. */
+/* Светлая тема: та же палитра, вывернутая по светлоте. Золото как текст темнеет до тёмно-золотого,
+   заливка кнопок — золотая с тёмными буквами. */
 html[data-theme="light"] {
   color-scheme: light;
   --projects-bg: linear-gradient(180deg, #fffdf8 0%, #f6f4ef 100%);
@@ -115,49 +114,49 @@ html[data-theme="light"] {
   --text-2: #302e28;
   --text-3: #47443c;
   --muted: #5d594f;
-  --accent: #8f1f31;
-  --accent-hover: #7a1f2b;
-  --accent-fill: #8f1f31;
-  --accent-ink: #ffffff;
-  --accent-edge: #8f1f31;
-  --accent-edge-soft: rgba(143, 31, 49, 0.34);
-  --accent-soft: rgba(143, 31, 49, 0.13);
-  --accent-glow: 0 10px 24px -8px rgba(143, 31, 49, 0.26);
-  --accent-glow-hover: 0 16px 34px -10px rgba(143, 31, 49, 0.34);
+  --accent: #8f6f1d;
+  --accent-hover: #7d6118;
+  --accent-fill: #dfb84e;
+  --accent-ink: #1a1608;
+  --accent-edge: #8f6f1d;
+  --accent-edge-soft: rgba(178, 141, 46, 0.34);
+  --accent-soft: rgba(178, 141, 46, 0.13);
+  --accent-glow: 0 10px 24px -8px rgba(178, 141, 46, 0.26);
+  --accent-glow-hover: 0 16px 34px -10px rgba(178, 141, 46, 0.34);
   --hair-high: rgba(24, 20, 10, 0.07);
   --card-border: rgba(24, 20, 10, 0.13);
-  --card-hover-border: rgba(168, 48, 48, 0.38);
+  --card-hover-border: rgba(207, 167, 60, 0.38);
   --glass: rgba(246, 244, 239, 0.62);
-  --glass-veil: linear-gradient(165deg, rgba(143, 31, 49, 0.10) 0%, rgba(143, 31, 49, 0.03) 52%, rgba(143, 31, 49, 0.07) 100%);
+  --glass-veil: linear-gradient(165deg, rgba(178, 141, 46, 0.10) 0%, rgba(178, 141, 46, 0.03) 52%, rgba(178, 141, 46, 0.07) 100%);
   --glass-surface: rgba(255, 255, 255, 0.58);
   --glass-surface-2: rgba(255, 255, 255, 0.75);
-  --glass-border: rgba(143, 31, 49, 0.35);
-  --glass-border-strong: rgba(143, 31, 49, 0.5);
+  --glass-border: rgba(178, 141, 46, 0.18);
+  --glass-border-strong: rgba(178, 141, 46, 0.5);
   --glass-highlight: inset 0 1px 0 #ffffff;
   --glass-blur: blur(24px) saturate(150%);
   --glass-shadow: 0 24px 48px -28px rgba(40, 32, 12, 0.35), 0 8px 20px -14px rgba(40, 32, 12, 0.22);
-  --accent-text: #8f1f31;
-  --accent-glass: rgba(143, 31, 49, 0.10);
-  --accent-glass-2: rgba(143, 31, 49, 0.06);
-  --accent-glass-hover: rgba(143, 31, 49, 0.16);
-  --accent-glass-border: rgba(143, 31, 49, 0.35);
-  --ambient-1: rgba(143, 31, 49, 0.07);
+  --accent-text: #8f6f1d;
+  --accent-glass: rgba(178, 141, 46, 0.10);
+  --accent-glass-2: rgba(178, 141, 46, 0.06);
+  --accent-glass-hover: rgba(178, 141, 46, 0.16);
+  --accent-glass-border: rgba(178, 141, 46, 0.35);
+  --ambient-1: rgba(178, 141, 46, 0.07);
   --ambient-2: rgba(126, 137, 150, 0.10);
   --grad-hero:
-    radial-gradient(60% 90% at 14% 96%, rgba(168, 48, 48, 0.13), transparent 62%),
-    radial-gradient(1150px 620px at 76% 22%, rgba(168, 48, 48, 0.09), transparent 70%),
+    radial-gradient(60% 90% at 14% 96%, rgba(207, 167, 60, 0.13), transparent 62%),
+    radial-gradient(1150px 620px at 76% 22%, rgba(207, 167, 60, 0.09), transparent 70%),
     radial-gradient(900px 520px at 8% 86%, rgba(126, 137, 150, 0.10), transparent 72%),
     radial-gradient(80% 55% at 50% -8%, rgba(255, 255, 255, 0.70), transparent 70%);
   --grad-card: linear-gradient(180deg, #ffffff 0%, #faf7f0 100%);
   --grad-chip: linear-gradient(180deg, #ffffff 0%, #f2eee4 100%);
   --grad-portrait: linear-gradient(180deg, #f2eee5 0%, #e3ded1 100%);
-  --halo: radial-gradient(closest-side, rgba(168, 48, 48, 0.20), transparent 72%);
-  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(168, 48, 48, 0.10), transparent 62%);
+  --halo: radial-gradient(closest-side, rgba(207, 167, 60, 0.20), transparent 72%);
+  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(207, 167, 60, 0.10), transparent 62%);
   --grain-opacity: 0.022;
   --grain-blend: multiply;
   --e1: inset 0 1px 0 #ffffff, 0 1px 2px rgba(40, 32, 12, 0.07), 0 10px 22px -16px rgba(40, 32, 12, 0.26);
   --e2: inset 0 1px 0 #ffffff, 0 6px 16px -8px rgba(40, 32, 12, 0.26);
-  --e3: inset 0 1px 0 #ffffff, 0 14px 34px -18px rgba(40, 32, 12, 0.28), 0 6px 18px -12px rgba(168, 48, 48, 0.25);
+  --e3: inset 0 1px 0 #ffffff, 0 14px 34px -18px rgba(40, 32, 12, 0.28), 0 6px 18px -12px rgba(207, 167, 60, 0.25);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -393,7 +392,7 @@ h2 {
   background: linear-gradient(90deg, transparent, var(--glass-border-strong), transparent);
   opacity: .9;
 }
-.dir:hover { transform: translateY(-3px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 60px -18px rgba(168, 48, 48, 0.35); }
+.dir:hover { transform: translateY(-3px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 60px -18px rgba(207, 167, 60, 0.35); }
 .dir h3 { font-size: var(--fs-h4); font-weight: 600; margin-bottom: var(--s1); }
 .dir p { color: var(--text-3); font-size: 15px; }
 .dir ul { list-style: none; margin-top: var(--s3); display: grid; gap: 6px; }
@@ -422,17 +421,19 @@ h2 {
   box-shadow: var(--glass-highlight), var(--glass-shadow);
   transition: border-color .2s var(--ease-out), transform .25s var(--ease-out), background .2s var(--ease-out), box-shadow .25s var(--ease-out);
 }
-.card:hover { transform: translateY(-2px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 44px -14px rgba(168, 48, 48, 0.30); }
+.card:hover { transform: translateY(-2px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 44px -14px rgba(207, 167, 60, 0.30); }
+.card { min-width: 0; }
+
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s2); }
 .kicker {
-  font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text);
+  font-size: var(--fs-cap); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text);
   background: var(--accent-glass); border: 1px solid var(--accent-glass-border);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   padding: 3px 9px; border-radius: 999px; white-space: nowrap;
 }
-.status { font-size: 13px; color: var(--text-2); text-align: right; font-weight: 500; }
+.status { font-size: 13px; color: var(--muted); text-align: right; font-weight: 400; }
 .card h3 { font-size: var(--fs-h3); letter-spacing: -0.015em; margin-bottom: 4px; }
-.card .sub { color: var(--muted); font-size: 15px; margin-bottom: var(--s2); }
+.card .sub { color: var(--text-2); font-size: 15px; margin-bottom: var(--s2); }
 /* результат — фигура карточки: крупнее и с акцентной чертой */
 .card .result {
   font-size: 16.5px; line-height: 1.45; color: var(--text);
@@ -472,14 +473,18 @@ h2 {
 .card-cta { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line-soft); display: flex; align-items: center; justify-content: space-between; gap: var(--s2); flex-wrap: wrap; }
 .cta-main { background: var(--accent-fill); color: var(--accent-ink); font-size: 14.5px; font-weight: 600; padding: 9px 16px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; transition: transform .18s var(--ease-out), box-shadow .2s var(--ease-out); }
 .cta-main::after { content: "\2192"; transition: transform .18s var(--ease-out); }
-.cta-main:hover { transform: translateY(-1px); box-shadow: var(--glass-shadow); }
+.cta-main:hover { filter: brightness(1.12); transform: translateY(-1px); box-shadow: var(--accent-glow); }
 .cta-main:hover::after { transform: translateX(3px); }
 .cta-more { color: var(--accent); font-size: 14.5px; }
+.cta-main { min-height: 44px; }
+.cta-more { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
+.cta-more:hover { color: var(--text); }
+.cta-note { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
 
 /* приглашение: отдельная полоса, не притворяется карточкой */
 .invite {
   display: flex; align-items: center; justify-content: space-between; gap: var(--s3);
-  margin-top: var(--s3); padding: var(--s3);
+  margin-top: var(--s5); padding: var(--s3);
   border: 1px solid var(--glass-border); border-radius: 22px;
   background: var(--accent-glass-2);
   backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
@@ -778,4 +783,9 @@ footer a { color: var(--accent); text-decoration: underline; }
 }
 @media (max-width: 700px) {
   .refusal { flex-direction: column; gap: 6px; }
+}
+@media (max-width: 700px) {
+  .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
+  .group-head { display: block; }
+  .group-head span { display: block; margin-top: 4px; }
 }
