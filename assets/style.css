@@ -685,7 +685,6 @@ footer a { color: var(--accent); text-decoration: underline; }
   .metric:nth-child(n+3) { border-top: 1px solid var(--line-soft); }
   .dirs { grid-template-columns: 1fr 1fr; }
   .principles { grid-template-columns: 1fr 1fr; }
-  .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
   .contact-grid, .case-body { grid-template-columns: 1fr; gap: var(--s4); }
   .case-side { position: static; }
   /* на телефоне меню не исчезает: остаются две ключевые ссылки */
@@ -771,7 +770,8 @@ footer a { color: var(--accent); text-decoration: underline; }
 @media (min-width: 2200px) { :root { --max: 1520px; } }
 @media (min-width: 2600px) { :root { --max: 1680px; } }
 /* от 1024 — три карточки в ряд; ниже — по одной, во всю ширину */
-@media (max-width: 1023px) {
+@media (max-width: 1180px) { .projects, #projects .group-block[data-group="products"] .projects { gap: 40px 24px; } #projects .card { padding: 16px; } }
+@media (max-width: 860px) {
   .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
 }
 
