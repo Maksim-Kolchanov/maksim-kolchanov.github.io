@@ -632,6 +632,16 @@ h2 {
 .contact-list a:hover { color: var(--accent); border-color: var(--accent); }
 .contact-list .row { display: flex; justify-content: space-between; gap: var(--s2); padding: 14px 0; font-size: 14.5px; border-bottom: 1px solid var(--line-soft); }
 .contact-list .row span:first-child { color: var(--muted); }
+/* ── контакты: один список строк ── */
+.contact-rows { margin-top: var(--s4); max-width: 920px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.c-row { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding: 16px 20px; min-height: 56px; border-top: 1px solid var(--line-soft); transition: background .16s var(--ease-out); }
+.c-row:first-child { border-top: none; }
+.c-row strong { font-size: 16px; line-height: 24px; font-weight: 500; color: var(--text); }
+.c-row .v { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; line-height: 20px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.c-row .v::after { content: "↗"; color: var(--accent-text); font-size: 14px; line-height: 1; }
+.c-row:hover { background: var(--surface-2); }
+.c-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.contact-factsline { margin-top: var(--s2); color: var(--muted); font-size: 13.5px; }
 
 /* ── карточка кейса ── */
 .case-head { padding: var(--s7) 0 var(--s5); }
