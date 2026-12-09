@@ -336,7 +336,7 @@ section.block { padding: var(--s7) 0; }
 section.block + section.block { border-top: 1px solid var(--line-hover); }
 #projects { background: var(--projects-bg); }
 
-.section-head { margin-bottom: var(--s4); max-width: 74ch; }
+.section-head { margin-bottom: var(--s3); max-width: 74ch; }
 #projects .section-head { margin-bottom: var(--s3); }
 .section-head .mark {
   display: block; font-size: var(--fs-cap); letter-spacing: 0.18em;
@@ -438,7 +438,7 @@ h2 {
 #projects .cta-main { font-size: 16px; line-height: 24px; font-weight: 500; padding: 0 20px; border-radius: 16px; min-height: 48px; }
 #projects .cta-more { font-size: 16px; line-height: 24px; font-weight: 500; color: var(--text); background: var(--surface-2); border-radius: 16px; padding: 0 18px; min-height: 48px; }
 #projects .cta-more:hover { background: var(--line); color: var(--text); }
-#projects .cta-note { margin-top: 12px; }
+#projects .cta-note { margin-top: 12px; min-height: 21px; }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s2); }
 .kicker {
@@ -553,6 +553,7 @@ h2 {
 .principle .num { font-family: Georgia, serif; font-size: 15px; letter-spacing: 0.08em; color: var(--accent); display: block; margin-bottom: 8px; }
 .principle h4 { font-size: var(--fs-h4); font-weight: 600; margin-bottom: 6px; }
 .principle p { font-size: var(--fs-sm); color: var(--muted); line-height: 1.5; }
+@media (min-width: 1001px) { .principle h4 { min-height: 3.32em; } }
 
 /* ── стек ── */
 .chips { display: flex; flex-wrap: wrap; gap: var(--s1); }
