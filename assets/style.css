@@ -406,11 +406,11 @@ h2 {
 .group-head span { font-size: var(--fs-sm); color: var(--muted); }
 .group-gap { margin-top: var(--s6); }
 
-.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s3); }
-#projects .group-block[data-group="products"] .projects { grid-template-columns: repeat(2, 1fr); }
-#projects .group-block[data-group="products"] .card h3 { font-size: 21px; }
-#projects .group-block[data-group="products"] .fact { grid-template-columns: 1fr; gap: 2px; }
-#projects .group-block[data-group="products"] .fact .k { font-size: 12.5px; }
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 32px; }
+#projects .group-block[data-group="products"] .projects { grid-template-columns: repeat(3, 1fr); }
+#projects .group-block[data-group="products"] .card h3 { font-size: 20px; line-height: 26px; font-weight: 800; }
+#projects .group-block[data-group="products"] .fact { grid-template-columns: 96px 1fr; gap: 12px; }
+#projects .group-block[data-group="products"] .fact .k { font-size: 14px; line-height: 20px; }
 .card {
   background: var(--glass-veil);
   border: 1px solid var(--glass-border);
@@ -423,6 +423,22 @@ h2 {
 }
 .card:hover { transform: translateY(-2px); border-color: var(--accent-glass-border); box-shadow: var(--glass-highlight), var(--glass-shadow), 0 0 44px -14px rgba(86, 94, 104, 0.30); }
 .card { min-width: 0; }
+#projects .card { background: var(--surface); border: 1px solid var(--line); padding: 20px; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; transition: border-color .2s var(--ease-out); }
+#projects .card:hover { transform: none; border-color: var(--line-hover); box-shadow: none; }
+#projects .card-plate { height: 112px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface-2); display: flex; flex-direction: column; justify-content: flex-end; padding: 16px 20px; margin-bottom: 16px; }
+#projects .card-plate .figure { font-size: 44px; line-height: 48px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+#projects .card-plate .cap { font-size: 14px; line-height: 20px; color: var(--text-2); margin-top: 2px; }
+#projects .kicker { font-weight: 500; letter-spacing: .06em; }
+#projects .status { font-size: 14px; line-height: 20px; color: var(--text-2); }
+#projects .card .sub { font-size: 14px; line-height: 20px; }
+#projects .facts { gap: 4px; margin-bottom: 16px; }
+#projects .fact { line-height: 20px; }
+#projects .fact .v { text-align: right; font-variant-numeric: tabular-nums; }
+#projects .card-cta { border-top: none; padding-top: 16px; gap: 12px; justify-content: flex-start; }
+#projects .cta-main { font-size: 16px; line-height: 24px; font-weight: 500; padding: 0 20px; border-radius: 16px; min-height: 48px; }
+#projects .cta-more { font-size: 16px; line-height: 24px; font-weight: 500; color: var(--text); background: var(--surface-2); border-radius: 16px; padding: 0 18px; min-height: 48px; }
+#projects .cta-more:hover { background: var(--line); color: var(--text); }
+#projects .cta-note { margin-top: 12px; }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s2); }
 .kicker {
