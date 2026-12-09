@@ -469,6 +469,12 @@ h2 {
 .hero-jump:hover span { transform: translateX(3px); }
 .card .more::after { content: "→"; transition: transform .18s ease; }
 .card:hover .more::after { transform: translateX(4px); }
+.card-cta { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line-soft); display: flex; align-items: center; justify-content: space-between; gap: var(--s2); flex-wrap: wrap; }
+.cta-main { background: var(--accent-fill); color: var(--accent-ink); font-size: 14.5px; font-weight: 600; padding: 9px 16px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; transition: transform .18s var(--ease-out), box-shadow .2s var(--ease-out); }
+.cta-main::after { content: "\2192"; transition: transform .18s var(--ease-out); }
+.cta-main:hover { transform: translateY(-1px); box-shadow: var(--glass-shadow); }
+.cta-main:hover::after { transform: translateX(3px); }
+.cta-more { color: var(--accent); font-size: 14.5px; }
 
 /* приглашение: отдельная полоса, не притворяется карточкой */
 .invite {
