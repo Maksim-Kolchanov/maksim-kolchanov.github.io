@@ -104,59 +104,59 @@
 html[data-theme="light"] {
   color-scheme: light;
   --projects-bg: linear-gradient(180deg, #ffffff 0%, #f7f7f6 100%);
-  --bg: #f8f6f3;
+  --bg: #f0f1f3;
   --surface: #ffffff;
-  --surface-2: #f4f2ed;
-  --line: #e5e2db;
-  --line-soft: #edeae4;
-  --line-hover: #d3cec2;
-  --text: #1c1714;
-  --text-2: #35302a;
-  --text-3: #4d463d;
-  --muted: #6b6459;
-  --accent: #7a1a28;
-  --accent-hover: #631220;
-  --accent-fill: #7a1a28;
+  --surface-2: #e8eaed;
+  --line: #d7dbe0;
+  --line-soft: rgba(215, 219, 224, 0.65);
+  --line-hover: #c3c9d1;
+  --text: #15212b;
+  --text-2: #2c3844;
+  --text-3: #46525f;
+  --muted: #5c6773;
+  --accent: #671222;
+  --accent-hover: #520d1c;
+  --accent-fill: #671222;
   --accent-ink: #ffffff;
-  --accent-edge: #7a1a28;
-  --accent-edge-soft: rgba(122, 26, 40, 0.34);
-  --accent-soft: rgba(122, 26, 40, 0.13);
-  --accent-glow: 0 10px 24px -8px rgba(122, 26, 40, 0.26);
-  --accent-glow-hover: 0 16px 34px -10px rgba(122, 26, 40, 0.34);
+  --accent-edge: #671222;
+  --accent-edge-soft: rgba(103, 18, 34, 0.34);
+  --accent-soft: rgba(103, 18, 34, 0.13);
+  --accent-glow: 0 10px 24px -8px rgba(103, 18, 34, 0.26);
+  --accent-glow-hover: 0 16px 34px -10px rgba(103, 18, 34, 0.34);
   --hair-high: rgba(24, 20, 10, 0.07);
-  --card-border: rgba(60, 35, 25, 0.10);
-  --card-hover-border: rgba(122, 26, 40, 0.35);
+  --card-border: #d7dbe0;
+  --card-hover-border: rgba(103, 18, 34, 0.30);
   --glass: #ffffff;
   --glass-veil: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 100%);
   --glass-surface: #ffffff;
   --glass-surface-2: #ffffff;
-  --glass-border: rgba(122, 26, 40, 0.13);
-  --glass-border-strong: rgba(122, 26, 40, 0.30);
+  --glass-border: rgba(215, 219, 224, 0.65);
+  --glass-border-strong: #d7dbe0;
   --glass-highlight: inset 0 1px 0 #ffffff;
   --glass-blur: blur(0px);
-  --glass-shadow: 0 24px 48px -28px rgba(20, 22, 26, 0.22), 0 8px 20px -14px rgba(20, 22, 26, 0.12);
-  --accent-text: #7a1626;
-  --accent-glass: rgba(122, 26, 40, 0.10);
-  --accent-glass-2: rgba(122, 26, 40, 0.06);
-  --accent-glass-hover: rgba(122, 26, 40, 0.16);
-  --accent-glass-border: rgba(122, 26, 40, 0.28);
-  --ambient-1: rgba(122, 26, 40, 0.07);
+  --glass-shadow: 0 1px 2px rgba(21, 33, 43, 0.06), 0 8px 24px rgba(21, 33, 43, 0.06);
+  --accent-text: #671222;
+  --accent-glass: rgba(103, 18, 34, 0.10);
+  --accent-glass-2: rgba(103, 18, 34, 0.06);
+  --accent-glass-hover: rgba(103, 18, 34, 0.16);
+  --accent-glass-border: rgba(103, 18, 34, 0.25);
+  --ambient-1: rgba(103, 18, 34, 0.07);
   --ambient-2: rgba(126, 137, 150, 0.10);
   --grad-hero:
-    radial-gradient(60% 90% at 14% 96%, rgba(122, 26, 40, 0.08), transparent 62%),
-    radial-gradient(1150px 620px at 76% 22%, rgba(122, 26, 40, 0.06), transparent 70%),
+    radial-gradient(60% 90% at 14% 96%, rgba(103, 18, 34, 0.08), transparent 62%),
+    radial-gradient(1150px 620px at 76% 22%, rgba(103, 18, 34, 0.06), transparent 70%),
     radial-gradient(900px 520px at 8% 86%, rgba(126, 137, 150, 0.10), transparent 72%),
     radial-gradient(80% 55% at 50% -8%, rgba(255, 255, 255, 0.70), transparent 70%);
-  --grad-card: linear-gradient(180deg, #ffffff 0%, #fbf9f6 100%);
-  --grad-chip: linear-gradient(180deg, #ffffff 0%, #f6f3ee 100%);
-  --grad-portrait: linear-gradient(180deg, #f6f3ee 0%, #ebe7df 100%);
-  --halo: radial-gradient(closest-side, rgba(122, 26, 40, 0.13), transparent 72%);
-  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(122, 26, 40, 0.07), transparent 62%);
+  --grad-card: linear-gradient(180deg, #ffffff 0%, #fcfcfd 100%);
+  --grad-chip: linear-gradient(180deg, #ffffff 0%, #eceef0 100%);
+  --grad-portrait: linear-gradient(180deg, #eef1f4 0%, #e2e6ea 100%);
+  --halo: radial-gradient(closest-side, rgba(103, 18, 34, 0.10), transparent 72%);
+  --invite-tint: radial-gradient(120% 140% at 0% 0%, rgba(103, 18, 34, 0.06), transparent 62%);
   --grain-opacity: 0.022;
   --grain-blend: multiply;
-  --e1: inset 0 1px 0 #ffffff, 0 1px 2px rgba(20, 22, 26, 0.05), 0 10px 22px -16px rgba(20, 22, 26, 0.14);
-  --e2: inset 0 1px 0 #ffffff, 0 6px 16px -8px rgba(20, 22, 26, 0.12);
-  --e3: inset 0 1px 0 #ffffff, 0 14px 34px -18px rgba(20, 22, 26, 0.16), 0 6px 18px -12px rgba(122, 26, 40, 0.18);
+  --e1: inset 0 1px 0 #ffffff, 0 1px 3px rgba(21, 33, 43, 0.06);
+  --e2: inset 0 1px 0 #ffffff, 0 6px 16px -8px rgba(21, 33, 43, 0.10);
+  --e3: inset 0 1px 0 #ffffff, 0 14px 34px -18px rgba(21, 33, 43, 0.16);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
