@@ -433,10 +433,10 @@ h2 {
 }
 .status { font-size: 13px; color: var(--muted); text-align: right; font-weight: 400; }
 .card h3 { font-size: var(--fs-h3); letter-spacing: -0.015em; margin-bottom: 4px; }
-.card .sub { color: var(--text-2); font-size: 15px; margin-bottom: var(--s2); }
+.card .sub { color: var(--text-2); font-size: 14.5px; margin-bottom: var(--s2); }
 /* результат — фигура карточки: крупнее и с акцентной чертой */
 .card .result {
-  font-size: 16.5px; line-height: 1.45; color: var(--text);
+  font-size: 17.5px; line-height: 1.45; color: var(--text);
   border-left: 2px solid var(--accent); padding-left: 14px;
   margin-bottom: var(--s3);
 }
@@ -473,7 +473,9 @@ h2 {
 .card-cta { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line-soft); display: flex; align-items: center; justify-content: space-between; gap: var(--s2); flex-wrap: wrap; }
 .cta-main { background: var(--accent-fill); color: var(--accent-ink); font-size: 14.5px; font-weight: 600; padding: 9px 16px; border-radius: 999px; display: inline-flex; align-items: center; gap: 8px; transition: transform .18s var(--ease-out), box-shadow .2s var(--ease-out); }
 .cta-main::after { content: "\2192"; transition: transform .18s var(--ease-out); }
-.cta-main:hover { filter: brightness(1.12); transform: translateY(-1px); box-shadow: var(--accent-glow); }
+@media (hover: hover) and (pointer: fine) {
+  .cta-main:hover { filter: brightness(1.12); transform: translateY(-1px); box-shadow: var(--accent-glow); }
+}
 .cta-main:hover::after { transform: translateX(3px); }
 .cta-more { color: var(--accent); font-size: 14.5px; }
 .cta-main { min-height: 44px; }
