@@ -730,6 +730,7 @@ footer a { color: var(--accent); text-decoration: underline; }
   }
   .topnav::-webkit-scrollbar { display: none; }
   .theme-toggle { margin-left: auto; }
+  .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
 }
 @media (hover: none) {
   .card:hover { transform: none; background: var(--glass-veil); border-color: var(--glass-border); }
@@ -758,8 +759,8 @@ footer a { color: var(--accent); text-decoration: underline; }
 @media (min-width: 1900px) { :root { --max: 1360px; } }
 @media (min-width: 2200px) { :root { --max: 1520px; } }
 @media (min-width: 2600px) { :root { --max: 1680px; } }
-/* на 1024–1200 три узкие карточки в ряд тесны — две колонки */
-@media (max-width: 1180px) and (min-width: 721px) {
+/* 701–1023: две колонки; от 1024 — три в ряд, как выдача новостроек */
+@media (max-width: 1023px) and (min-width: 701px) {
   #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr 1fr; }
 }
 
