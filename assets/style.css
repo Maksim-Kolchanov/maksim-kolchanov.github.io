@@ -425,8 +425,8 @@ h2 {
 .card { min-width: 0; }
 #projects .card { background: var(--surface); border: 1px solid var(--line); padding: 20px; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; transition: border-color .2s var(--ease-out); }
 #projects .card:hover { transform: none; border-color: var(--line-hover); box-shadow: none; }
-#projects .card-plate { height: 112px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface-2); display: flex; flex-direction: column; justify-content: flex-end; padding: 16px 20px; margin-bottom: 16px; }
-#projects .card-plate .figure { font-size: 44px; line-height: 48px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--accent-text); }
+#projects .card-plate { align-self: flex-start; display: inline-flex; flex-direction: column; justify-content: flex-end; width: 220px; max-width: 100%; min-height: 122px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface-2); padding: 14px 18px 16px; margin-bottom: 16px; }
+#projects .card-plate .figure { white-space: nowrap; font-size: 44px; line-height: 48px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--accent-text); }
 #projects .card-plate .cap { font-size: 14px; line-height: 20px; color: var(--text-2); margin-top: 2px; }
 #projects .kicker { font-weight: 500; letter-spacing: .06em; }
 #projects .status { font-size: 14px; line-height: 20px; color: var(--text-2); }
@@ -438,7 +438,7 @@ h2 {
 #projects .cta-main { font-size: 16px; line-height: 24px; font-weight: 500; padding: 0 20px; border-radius: 16px; min-height: 48px; }
 #projects .cta-more { font-size: 16px; line-height: 24px; font-weight: 500; color: var(--text); background: var(--surface-2); border-radius: 16px; padding: 0 18px; min-height: 48px; }
 #projects .cta-more:hover { background: var(--line); color: var(--text); }
-#projects .cta-note { margin-top: 12px; min-height: 21px; }
+#projects .cta-note { margin-top: 12px; min-height: 42px; }
 
 .card-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s2); }
 .kicker {
@@ -771,7 +771,7 @@ footer a { color: var(--accent); text-decoration: underline; }
 @media (min-width: 2200px) { :root { --max: 1520px; } }
 @media (min-width: 2600px) { :root { --max: 1680px; } }
 /* от 1024 — три карточки в ряд; ниже — по одной, во всю ширину */
-@media (max-width: 1180px) { .projects, #projects .group-block[data-group="products"] .projects { gap: 40px 24px; } #projects .card { padding: 16px; } .cta-main { font-size: 13px; } #projects .cta-note { min-height: 42px; } }
+@media (max-width: 1180px) { .projects, #projects .group-block[data-group="products"] .projects { gap: 40px 24px; } #projects .card { padding: 16px; } .cta-main { font-size: 13px; }  }
 @media (max-width: 700px) {
   .projects, #projects .group-block[data-group="products"] .projects { grid-template-columns: 1fr; }
 }

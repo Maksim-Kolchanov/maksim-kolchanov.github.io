@@ -8,7 +8,7 @@
 <meta property="og:title" content="Отчёт ЕГРН">
 <meta property="og:description" content="Клиент присылает адрес или кадастровый номер — бот находит объект, считает стоимость отчёта, принимает оплату и присылает готовый документ в чат.">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="assets/style.css?v=narrow9">
+<link rel="stylesheet" href="assets/style.css?v=graphite15">
 <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"||t==="dark"?t:(window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
 <script src="assets/theme.js" defer></script>
 </head>
@@ -33,25 +33,24 @@
   <div class="wrap">
     <a class="back" href="index.html#projects">← все проекты</a>
     <h1>Отчёт ЕГРН</h1>
-    <p class="sub">Telegram и MAX бот заказа отчётов из реестра</p>
+    <p class="sub">Бот заказа отчётов из реестра — в Telegram и MAX</p>
   </div>
 </section>
 
 <div class="wrap case-body">
   <div class="case-text">
-<p>Задача была простая и неприятная: отчёт ЕГРН нужен в каждой второй сделке, а заказывают его вручную — сайт, форма, оплата, ожидание на почту. Бот сводит это к трём сообщениям в чат.</p><p>Внутри — поиск по адресу и кадастровому номеру, подсчёт цены, оплата ЮKassa и AI-помощник на LangChain с DeepSeek и FAISS: он отвечает на вопросы по объекту до заказа, чтобы человек не платил за отчёт, который ему не нужен.</p><p>Документация проекта — 29 глав: архитектура, обработчики, услуги, ошибки, тесты. Это не тщеславие: без неё я сам через месяц не помню, почему платёж идемпотентен именно так.</p>  </div>
+<p>Отчёт из реестра нужен почти в каждой сделке, а заказывают его вручную: сайт, форма, оплата, ожидание на почту. В боте это три сообщения в чат.</p><p>Присылаете адрес или кадастровый номер — бот находит объект, считает стоимость, принимает оплату через YooKassa и отдаёт готовый документ. До заказа можно задать вопрос по объекту и понять, нужен ли отчёт.</p>  </div>
   <aside class="case-side">
     <div class="side-block">
       <h5>Факты</h5>
-      <div class="row"><span class="k">код</span><span>816 файлов, 175 468 строк Python</span></div>
       <div class="row"><span class="k">платформы</span><span>Telegram и MAX</span></div>
       <div class="row"><span class="k">оплата</span><span>YooKassa, полный цикл</span></div>
-      <div class="row"><span class="k">статус</span><span>в продакшене, версия 1.0.5</span></div>
+      <div class="row"><span class="k">статус</span><span>работает</span></div>
     </div>
     <div class="side-block">
       <h5>Технологии</h5>
       <div class="chips">
-<span class="chip">Python</span><span class="chip">Telegram Bot API</span><span class="chip">MAX Bot API</span><span class="chip">YooKassa</span><span class="chip">SQLite</span><span class="chip">LangChain</span><span class="chip">DeepSeek</span><span class="chip">FAISS</span>      </div>
+<span class="chip">Python</span><span class="chip">Telegram Bot API</span><span class="chip">MAX Bot API</span><span class="chip">YooKassa</span><span class="chip">SQLite</span>      </div>
     </div>
     <div class="side-block">
       <h5>Ссылка</h5>
@@ -62,7 +61,7 @@
 <footer>
   <div class="wrap foot">
     <div>© 2026 Колчанов М.С. · Екатеринбург</div>
-    <div>Сделано вручную: HTML + CSS, без конструкторов — <a href="https://github.com/Maksim-Kolchanov/maksim-kolchanov.github.io" target="_blank" rel="noopener">репозиторий</a></div>
+    <div>HTML + CSS, без конструкторов — <a href="https://github.com/Maksim-Kolchanov/maksim-kolchanov.github.io" target="_blank" rel="noopener">репозиторий</a></div>
   </div>
 </footer>
 </body>

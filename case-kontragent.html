@@ -8,7 +8,7 @@
 <meta property="og:title" content="Проверка контрагента">
 <meta property="og:description" content="Вводишь ИНН, название или ФИО — бот проверяет 28 открытых госреестров и присылает выжимку в чат, полный отчёт доступен кнопкой в PDF.">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="assets/style.css?v=narrow9">
+<link rel="stylesheet" href="assets/style.css?v=graphite15">
 <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"||t==="dark"?t:(window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
 <script src="assets/theme.js" defer></script>
 </head>
@@ -33,32 +33,31 @@
   <div class="wrap">
     <a class="back" href="index.html#projects">← все проекты</a>
     <h1>Проверка контрагента</h1>
-    <p class="sub">бот, который собирает отчёт по участнику сделки за минуту</p>
+    <p class="sub">бот собирает отчёт по участнику сделки из открытых реестров</p>
   </div>
 </section>
 
 <div class="wrap case-body">
   <div class="case-text">
-<p>В сделке всегда есть вторая сторона, и вопрос «кто передо мной» решается не интуицией. Ручная проверка по десяти сайтам занимает час и всё равно неполная.</p><p>Бот собирает данные из открытых реестров, сводит в один отчёт и объясняет простым языком, что означает каждая находка — банкротство, дисквалификация, массовый адрес, исполнительные производства.</p><p>Отдельная дисциплина — не соврать: если источник не ответил, в отчёте стоит «не проверено», а не «чисто». Разница между этими двумя словами стоит денег клиента.</p>  </div>
+<p>В сделке всегда есть вторая сторона, и проверять её лучше до аванса. Бот собирает сведения из открытых госреестров, сводит их в один документ и объясняет находки простым языком: банкротство, дисквалификация, массовый адрес, исполнительные производства.</p><p>Ручная проверка по десятку сайтов занимает час и всё равно выходит неполной. Здесь на одного человека — один отчёт: сначала выжимка в Telegram, при необходимости PDF по кнопке.</p><p>Отдельно слежу за формулировками. Если источник не ответил, в отчёте стоит «не проверено», а не «чисто». Это не одно и то же, и разница стоит денег.</p>  </div>
   <aside class="case-side">
     <div class="side-block">
       <h5>Факты</h5>
-      <div class="row"><span class="k">код</span><span>432 файла, 69 779 строк Python</span></div>
       <div class="row"><span class="k">источники</span><span>28 открытых государственных реестров</span></div>
-      <div class="row"><span class="k">вывод</span><span>сообщение в Telegram + PDF по кнопке</span></div>
+      <div class="row"><span class="k">вывод</span><span>сообщение в Telegram, PDF по кнопке</span></div>
       <div class="row"><span class="k">статус</span><span>работает</span></div>
     </div>
     <div class="side-block">
       <h5>Технологии</h5>
       <div class="chips">
-<span class="chip">Python</span><span class="chip">Telegram Bot API</span><span class="chip">госреестры</span><span class="chip">PDF-генерация</span>      </div>
+<span class="chip">Python</span><span class="chip">Telegram Bot API</span><span class="chip">PDF-генерация</span>      </div>
     </div>
   </aside>
 </div>
 <footer>
   <div class="wrap foot">
     <div>© 2026 Колчанов М.С. · Екатеринбург</div>
-    <div>Сделано вручную: HTML + CSS, без конструкторов — <a href="https://github.com/Maksim-Kolchanov/maksim-kolchanov.github.io" target="_blank" rel="noopener">репозиторий</a></div>
+    <div>HTML + CSS, без конструкторов — <a href="https://github.com/Maksim-Kolchanov/maksim-kolchanov.github.io" target="_blank" rel="noopener">репозиторий</a></div>
   </div>
 </footer>
 </body>
