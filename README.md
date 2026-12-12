@@ -11,7 +11,6 @@
 - `case-egrn.html` — Отчёт ЕГРН.
 - `case-skan-ekspert.html` — Кабинет сделки «Скан.Эксперт».
 - `case-kontragent.html` — Проверка контрагента.
-- `case-kontur.html` — Инженерный контур агента.
 
 ## Файлы
 
