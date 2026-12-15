@@ -48,9 +48,9 @@
   --projects-tint: linear-gradient(180deg, rgba(22, 34, 30, 0.65) 0%, rgba(11, 18, 16, 0) 100%);
   --contact-tint: radial-gradient(70% 100% at 8% 0%, rgba(30, 107, 87, 0.16), transparent 64%);
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 14px 34px -16px rgba(0, 0, 0, 0.70);
-  --shadow-lg: 0 30px 70px -30px rgba(0, 0, 0, 0.80);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 18px 44px -22px rgba(0, 0, 0, 0.62), 0 2px 6px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 40px 90px -44px rgba(0, 0, 0, 0.72), 0 4px 14px rgba(0, 0, 0, 0.30);
   --photo-shade: linear-gradient(180deg, rgba(6, 10, 9, 0) 58%, rgba(6, 10, 9, 0.62) 100%);
   --grain-opacity: 0.035;
 
@@ -69,9 +69,12 @@
   --fs-h2: clamp(28px, 2.8vw + 12px, 50px);
   --fs-h1: clamp(42px, 6.4vw + 12px, 98px);
 
-  --r-sm: 10px;
-  --r-md: 16px;
-  --r-lg: 22px;
+  /* радиусы — мягкие, «айосьи»: крупные непрерывные скругления на контейнерах,
+     pill на всём, что нажимается, вложенный радиус = внешний − паспарту */
+  --r-sm: 12px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --r-xl: 36px;
   --r-pill: 999px;
 
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -114,9 +117,9 @@ html[data-theme="light"] {
   --projects-tint: linear-gradient(180deg, rgba(240, 238, 231, 0.75) 0%, rgba(245, 243, 238, 0) 100%);
   --contact-tint: radial-gradient(70% 100% at 8% 0%, rgba(22, 96, 80, 0.08), transparent 64%);
 
-  --shadow-sm: 0 1px 2px rgba(19, 32, 25, 0.06);
-  --shadow-md: 0 14px 30px -18px rgba(19, 32, 25, 0.22);
-  --shadow-lg: 0 26px 60px -30px rgba(19, 32, 25, 0.30);
+  --shadow-sm: 0 1px 3px rgba(19, 32, 25, 0.06);
+  --shadow-md: 0 18px 40px -22px rgba(19, 32, 25, 0.18), 0 2px 6px rgba(19, 32, 25, 0.06);
+  --shadow-lg: 0 34px 80px -38px rgba(19, 32, 25, 0.26), 0 4px 12px rgba(19, 32, 25, 0.07);
   --grain-opacity: 0.022;
 }
 
@@ -184,7 +187,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .topnav a:hover::after { transform: scaleX(1); }
 
 .theme-toggle {
-  width: 42px; height: 42px; display: inline-grid; place-items: center; flex: none;
+  width: 44px; height: 44px; display: inline-grid; place-items: center; flex: none;
   background: var(--surface-2); color: var(--text-3); cursor: pointer;
   border: 1px solid var(--line); border-radius: var(--r-pill);
   transition: color .16s var(--ease), border-color .16s var(--ease), background .16s var(--ease);
@@ -251,7 +254,7 @@ h1.name {
   padding: 10px;
   background: linear-gradient(180deg, var(--surface-2), var(--surface));
   border: 1px solid var(--line);
-  border-radius: 26px;
+  border-radius: var(--r-xl);
   box-shadow: var(--shadow-lg);
 }
 .portrait::before {
@@ -259,7 +262,7 @@ h1.name {
   background: radial-gradient(closest-side, var(--accent-soft), transparent 72%);
   filter: blur(32px); pointer-events: none;
 }
-.portrait-inner, .workspace-inner { position: relative; border-radius: 18px; overflow: hidden; }
+.portrait-inner, .workspace-inner { position: relative; border-radius: calc(var(--r-xl) - 10px); overflow: hidden; }
 .portrait-inner img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
 .workspace-inner img { width: 100%; height: clamp(190px, 26vw, 330px); object-fit: cover; }
 .portrait-inner::after, .workspace-inner::after {
@@ -418,7 +421,7 @@ h2 {
   padding: 18px 22px;
   background: var(--surface); border: 1px solid var(--line);
   border-left: 3px solid var(--gold);
-  border-radius: 0 var(--r-md) var(--r-md) 0;
+  border-radius: var(--r-md);
 }
 .refusal-mark {
   font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
@@ -431,7 +434,7 @@ h2 {
 .workspace {
   margin: var(--s5) 0 0; position: relative; padding: 10px;
   background: linear-gradient(180deg, var(--surface-2), var(--surface));
-  border: 1px solid var(--line); border-radius: 26px;
+  border: 1px solid var(--line); border-radius: var(--r-xl);
   box-shadow: var(--shadow-lg);
 }
 .workspace::before {
@@ -474,12 +477,16 @@ h2 {
   overflow: hidden;
 }
 .c-row {
+  position: relative;
   display: flex; align-items: center; justify-content: space-between; gap: var(--s2);
-  padding: 15px 24px; min-height: 56px;
-  border-top: 1px solid var(--line-soft);
+  padding: 16px 26px; min-height: 56px;
   transition: background .16s var(--ease-out);
 }
-.c-row:first-child { border-top: none; }
+/* разделитель как в айосовском grouped-списке: линия начинается от текста, не от края */
+.c-row + .c-row::before {
+  content: ""; position: absolute; top: 0; left: 26px; right: 0; height: 1px;
+  background: var(--line-soft); pointer-events: none;
+}
 .c-row strong { font-size: 15.5px; line-height: 1.4; font-weight: 500; color: var(--text); }
 .c-row .v { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14px; line-height: 1.4; white-space: nowrap; }
 .c-row .v::after { content: "\2197"; color: var(--accent); font-size: 14px; line-height: 1; }
@@ -567,7 +574,9 @@ footer a:hover { color: var(--accent); }
   .principles { grid-template-columns: 1fr; }
   .hero-jump { width: 100%; }
   .card { padding: 20px; }
-  .contact-tile, .c-row { padding-inline: 18px; }
+  .contact-tile { padding: 20px 18px; }
+  .c-row { padding-inline: 18px; }
+  .c-row + .c-row::before { left: 18px; }
   .case-side { padding: 20px; }
   .workspace-inner img { height: 200px; }
 }
