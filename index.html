@@ -8,7 +8,10 @@
 <meta property="og:title" content="Максим Колчанов — недвижимость и сервисы">
 <meta property="og:description" content="Риелтор в Екатеринбурге с 2009 года. С 2023-го сам пишу программы для своей работы">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="assets/style.css?v=terracotta16">
+<meta name="theme-color" content="#0b1210" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2715%27%20fill%3D%27%23166050%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2738%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3E%D0%9A%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="assets/style.css?v=emerald1">
 <script>try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"||t==="dark"?t:(window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
 <script src="assets/theme.js" defer></script>
 </head>
@@ -40,7 +43,6 @@
       </div>
       <h1 class="name">Максим Колчанов</h1>
       <p class="tagline">Я риелтор с 2009 года. С 2023-го пишу небольшие программы для своей работы</p>
-      <a class="hero-jump" href="#projects">Проекты <span>→</span></a>
     </div>
     <figure class="portrait">
       <div class="portrait-inner">
@@ -56,11 +58,10 @@
     </figure>
     <div class="hero-body">
       <p class="intro">В 2023-м сел за код: часть рутины перестала отнимать время. Так появились бот ЕГРН, кабинет сделки и проверка контрагента — сначала для себя, потом для клиентов.</p>
+      <a class="hero-jump" href="#projects">Проекты <span>→</span></a>
     </div>
   </div>
 </section>
-
-
 
 <section class="block" id="projects">
   <div class="wrap">
@@ -184,15 +185,26 @@
     </div>
   </section>
 
-
 <section class="block" id="contact">
   <div class="wrap">
-    <span class="mark" style="display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:16px">03 · контакт</span>
-    <h2 class="contact-lead">Напишите мне</h2>
-    <p class="contact-hint">Продать, купить, сдать или взять ипотеку — напишите мне в Telegram или MAX, как удобнее.</p>
+    <div class="section-head">
+      <span class="mark">03 · контакт</span>
+      <h2 class="contact-lead">Напишите мне</h2>
+      <p class="contact-hint">Продать, купить, сдать или взять ипотеку — напишите мне в Telegram или MAX, как удобнее.</p>
+    </div>
+    <div class="contact-primary">
+      <a class="contact-tile" href="https://t.me/lch212" target="_blank" rel="noopener">
+        <span class="tile-cap">Telegram</span>
+        <span class="tile-value">@lch212</span>
+        <span class="tile-note">Мой канал в Telegram</span>
+      </a>
+      <a class="contact-tile" href="https://max.ru/id594702626125_biz" target="_blank" rel="noopener">
+        <span class="tile-cap">MAX</span>
+        <span class="tile-value">Мой канал</span>
+        <span class="tile-note">Мессенджер MAX</span>
+      </a>
+    </div>
     <div class="contact-rows">
-      <a class="c-row" href="https://t.me/lch212" target="_blank" rel="noopener"><strong>Мой канал в Telegram</strong><span class="v">@lch212</span></a>
-      <a class="c-row" href="https://max.ru/id594702626125_biz" target="_blank" rel="noopener"><strong>Мой канал в MAX</strong><span class="v">MAX</span></a>
       <a class="c-row" href="https://t.me/EKBEGRNBot" target="_blank" rel="noopener"><strong>Отчёт ЕГРН · бот</strong><span class="v">@EKBEGRNBot</span></a>
       <a class="c-row" href="https://t.me/SCANExpertBot" target="_blank" rel="noopener"><strong>Скан.Эксперт · бот</strong><span class="v">@SCANExpertBot</span></a>
       <a class="c-row" href="https://t.me/botEGRN" target="_blank" rel="noopener"><strong>Отчёт ЕГРН · канал</strong><span class="v">Telegram</span></a>
