@@ -1,5 +1,5 @@
 /* ------------------------------------------------------------------
-   portfolio-maxim — оформление v3 «Тихий изумруд»
+   portfolio-maxim — оформление v4 «Янтарь на графите»
    Гештальт-основа:
    · фигура/фон — на первом экране одна фигура (имя и портрет), остальное фон;
    · близость — расстояние кодирует отношение, а не линии;
@@ -7,8 +7,8 @@
    · непрерывность — общая левая граница текста и одна ось секций;
    · общая область — рамка только там, где элемент самодостаточен;
    · прегнантность — минимум уровней серого, минимум линий, максимум воздуха.
-   Палитра: чернильно-зелёная база, тёплая бумага в светлой теме,
-   изумруд — действие и метки, латунь — цифры-показатели.
+   Палитра: холодный графит под серо-синее фото, тёплая бумага в светлой теме,
+   янтарь (линзы на портрете) — действие и метки, сталь — цифры-показатели.
    ------------------------------------------------------------------ */
 
 :root {
@@ -16,42 +16,42 @@
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
   --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
 
-  --bg: #0b1210;
-  --surface: #111a17;
-  --surface-2: #16221e;
-  --surface-3: #1b2a24;
-  --line: #22322c;
-  --line-soft: #182621;
-  --line-strong: #2f443c;
+  --bg: #14161a;
+  --surface: #1a1d23;
+  --surface-2: #1f232a;
+  --surface-3: #252a32;
+  --line: #2c323c;
+  --line-soft: #21262e;
+  --line-strong: #3b434f;
 
-  --text: #eef3ef;
-  --text-2: #c9d6cf;
-  --text-3: #a3b4ab;
-  --muted: #87988f;
+  --text: #eef0f2;
+  --text-2: #cfd5db;
+  --text-3: #a7b0b9;
+  --muted: #8a949f;
 
-  --accent: #84d3b6;
-  --accent-strong: #a7e3cc;
-  --accent-fill: #1e6b57;
-  --accent-fill-hover: #247a63;
+  --accent: #d99a62;
+  --accent-strong: #e8b184;
+  --accent-fill: #9a5a35;
+  --accent-fill-hover: #ad6840;
   --accent-ink: #ffffff;
-  --accent-soft: rgba(132, 211, 182, 0.12);
-  --accent-border: rgba(132, 211, 182, 0.30);
-  --accent-shadow: rgba(30, 107, 87, 0.45);
-  --gold: #d8a56b;
-  --ok: #5fc49a;
+  --accent-soft: rgba(217, 154, 98, 0.12);
+  --accent-border: rgba(217, 154, 98, 0.30);
+  --accent-shadow: rgba(154, 90, 53, 0.45);
+  --gold: #93a7ba;
+  --ok: #5fb98c;
 
-  --header-bg: rgba(11, 18, 16, 0.78);
-  --hero-grid-line: rgba(132, 211, 182, 0.075);
-  --ambient-1: rgba(30, 107, 87, 0.22);
-  --ambient-2: rgba(216, 165, 107, 0.07);
-  --hero-tint: radial-gradient(60% 80% at 82% 12%, rgba(30, 107, 87, 0.20), transparent 64%);
-  --projects-tint: linear-gradient(180deg, rgba(22, 34, 30, 0.65) 0%, rgba(11, 18, 16, 0) 100%);
-  --contact-tint: radial-gradient(70% 100% at 8% 0%, rgba(30, 107, 87, 0.16), transparent 64%);
+  --header-bg: rgba(20, 22, 26, 0.78);
+  --hero-grid-line: rgba(147, 167, 186, 0.075);
+  --ambient-1: rgba(154, 90, 53, 0.20);
+  --ambient-2: rgba(147, 167, 186, 0.07);
+  --hero-tint: radial-gradient(60% 80% at 82% 12%, rgba(154, 90, 53, 0.20), transparent 64%);
+  --projects-tint: linear-gradient(180deg, rgba(31, 35, 42, 0.65) 0%, rgba(20, 22, 26, 0) 100%);
+  --contact-tint: radial-gradient(70% 100% at 8% 0%, rgba(154, 90, 53, 0.16), transparent 64%);
 
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30);
   --shadow-md: 0 18px 44px -22px rgba(0, 0, 0, 0.62), 0 2px 6px rgba(0, 0, 0, 0.28);
   --shadow-lg: 0 40px 90px -44px rgba(0, 0, 0, 0.72), 0 4px 14px rgba(0, 0, 0, 0.30);
-  --photo-shade: linear-gradient(180deg, rgba(6, 10, 9, 0) 58%, rgba(6, 10, 9, 0.62) 100%);
+  --photo-shade: linear-gradient(180deg, rgba(10, 12, 15, 0) 58%, rgba(10, 12, 15, 0.62) 100%);
   --grain-opacity: 0.035;
 
   /* модульная сетка 8px */
@@ -93,33 +93,33 @@ html[data-theme="light"] {
   --line-soft: #e9e6dd;
   --line-strong: #c8c3b4;
 
-  --text: #132019;
-  --text-2: #2c3b33;
-  --text-3: #475850;
-  --muted: #5f7067;
+  --text: #17191d;
+  --text-2: #2d323a;
+  --text-3: #48505a;
+  --muted: #5f6771;
 
-  --accent: #166050;
-  --accent-strong: #0f4a3c;
-  --accent-fill: #166050;
-  --accent-fill-hover: #124f42;
+  --accent: #9a4f22;
+  --accent-strong: #7d3f19;
+  --accent-fill: #9a4f22;
+  --accent-fill-hover: #824019;
   --accent-ink: #ffffff;
-  --accent-soft: rgba(22, 96, 80, 0.09);
-  --accent-border: rgba(22, 96, 80, 0.26);
-  --accent-shadow: rgba(22, 96, 80, 0.30);
-  --gold: #8a5c26;
-  --ok: #1f8a63;
+  --accent-soft: rgba(154, 79, 34, 0.09);
+  --accent-border: rgba(154, 79, 34, 0.26);
+  --accent-shadow: rgba(154, 79, 34, 0.30);
+  --gold: #4f6173;
+  --ok: #2f7d55;
 
   --header-bg: rgba(245, 243, 238, 0.82);
-  --hero-grid-line: rgba(22, 96, 80, 0.08);
-  --ambient-1: rgba(22, 96, 80, 0.10);
-  --ambient-2: rgba(154, 106, 47, 0.08);
-  --hero-tint: radial-gradient(60% 80% at 82% 12%, rgba(22, 96, 80, 0.10), transparent 64%);
+  --hero-grid-line: rgba(79, 97, 115, 0.10);
+  --ambient-1: rgba(154, 79, 34, 0.10);
+  --ambient-2: rgba(79, 97, 115, 0.08);
+  --hero-tint: radial-gradient(60% 80% at 82% 12%, rgba(154, 79, 34, 0.10), transparent 64%);
   --projects-tint: linear-gradient(180deg, rgba(240, 238, 231, 0.75) 0%, rgba(245, 243, 238, 0) 100%);
-  --contact-tint: radial-gradient(70% 100% at 8% 0%, rgba(22, 96, 80, 0.08), transparent 64%);
+  --contact-tint: radial-gradient(70% 100% at 8% 0%, rgba(154, 79, 34, 0.08), transparent 64%);
 
-  --shadow-sm: 0 1px 3px rgba(19, 32, 25, 0.06);
-  --shadow-md: 0 18px 40px -22px rgba(19, 32, 25, 0.18), 0 2px 6px rgba(19, 32, 25, 0.06);
-  --shadow-lg: 0 34px 80px -38px rgba(19, 32, 25, 0.26), 0 4px 12px rgba(19, 32, 25, 0.07);
+  --shadow-sm: 0 1px 3px rgba(23, 25, 29, 0.06);
+  --shadow-md: 0 18px 40px -22px rgba(23, 25, 29, 0.18), 0 2px 6px rgba(23, 25, 29, 0.06);
+  --shadow-lg: 0 34px 80px -38px rgba(23, 25, 29, 0.26), 0 4px 12px rgba(23, 25, 29, 0.07);
   --grain-opacity: 0.022;
 }
 
@@ -273,14 +273,14 @@ h1.name {
   position: absolute; left: 22px; bottom: 22px; z-index: 2;
   display: inline-flex; align-items: center; gap: 8px;
   padding: 7px 13px; border-radius: var(--r-pill);
-  background: rgba(8, 14, 12, 0.58); border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(10, 12, 15, 0.58); border: 1px solid rgba(255, 255, 255, 0.14);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-  color: #e9f1ed; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #eef0f2; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
   line-height: 1.4;
 }
 .portrait figcaption .dot {
-  width: 6px; height: 6px; border-radius: 50%; background: #84d3b6; flex: none;
-  box-shadow: 0 0 0 3px rgba(132, 211, 182, 0.22);
+  width: 6px; height: 6px; border-radius: 50%; background: #d99a62; flex: none;
+  box-shadow: 0 0 0 3px rgba(217, 154, 98, 0.22);
 }
 
 /* кнопки: одна форма на всей странице */
@@ -361,6 +361,7 @@ h2 {
 }
 .status { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text-3); white-space: nowrap; }
 .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 3px var(--accent-soft); }
+.status--wip::before { background: var(--gold); }
 
 .card h3 { font-family: var(--font-serif); font-size: clamp(20px, 1.5vw, 23px); font-weight: 400; line-height: 1.22; letter-spacing: -0.01em; margin-bottom: 6px; }
 .card .sub { color: var(--text-3); font-size: 14.5px; line-height: 1.5; margin-bottom: var(--s2); }
