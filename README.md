@@ -9,7 +9,7 @@
 
 - `index.html` — главная: направления, проекты, подход, путь, контакт, стек.
 - `case-egrn.html` — Отчёт ЕГРН.
-- `case-skan-ekspert.html` — Кабинет сделки «Скан.Эксперт».
+- `case-skan-ekspert.html` — Скан.Эксперт.
 - `case-kontragent.html` — Проверка контрагента.
 
 ## Файлы
