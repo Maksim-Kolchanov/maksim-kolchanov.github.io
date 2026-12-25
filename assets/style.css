@@ -325,8 +325,8 @@ h2 {
 .group-head span { font-size: var(--fs-sm); color: var(--muted); }
 .group-gap { margin-top: var(--s6); }
 
-/* сетка сама подбирает число колонок под ширину: 1 → 2 → 3 → 4 → 5 */
-.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; align-items: stretch; }
+/* карточек четыре — 2x2 на десктопе (симметрично, без висящей одной в ряду); на мобиле 1, на очень широких 4 в линию */
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
 
 .card {
   min-width: 0;
@@ -612,6 +612,9 @@ footer a:hover { color: var(--accent); }
 @media (min-width: 1900px) { :root { --max: 1360px; } }
 @media (min-width: 2200px) { :root { --max: 1520px; } }
 @media (min-width: 2600px) { :root { --max: 1680px; } }
+
+@media (max-width: 700px) { .projects { grid-template-columns: 1fr; } }
+@media (min-width: 1900px) { .projects { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* ── появление карточек при входе в экран: только состояние элемента, без постоянных петель ── */
 @media (prefers-reduced-motion: no-preference) {
