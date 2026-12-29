@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# LLM index: https://maksim-kolchanov.github.io/llms.txt
+Sitemap: https://maksim-kolchanov.github.io/sitemap.xml

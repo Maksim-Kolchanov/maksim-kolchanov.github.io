@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Проверка контрагента — 28 источников в Telegram | Максим Колчанов</title>
+<meta name="description" content="Введите ФИО и дату рождения — бот и мини-приложение в Telegram проверяют 28 открытых государственных источников и присылают выжимку, полный отчёт — PDF по кнопке.">
+<meta property="og:title" content="Проверка контрагента — Максим Колчанов">
+<meta property="og:description" content="Введите ФИО и дату рождения — бот и мини-приложение в Telegram проверяют 28 открытых государственных источников и присылают выжимку, полный отчёт — PDF по кнопке.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Максим Колчанов — недвижимость и сервисы">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://maksim-kolchanov.github.io/case-kontragent.html">
+<meta property="og:image" content="https://maksim-kolchanov.github.io/assets/og/og-kontragent.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Проверка контрагента — бот по 28 источникам">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Проверка контрагента — Максим Колчанов">
+<meta name="twitter:description" content="Введите ФИО и дату рождения — бот и мини-приложение в Telegram проверяют 28 открытых государственных источников и присылают выжимку, полный отчёт — PDF по кнопке.">
+<meta name="twitter:image" content="https://maksim-kolchanov.github.io/assets/og/og-kontragent.png">
+<link rel="canonical" href="https://maksim-kolchanov.github.io/case-kontragent.html">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)" data-theme="dark">
+<meta name="theme-color" content="#f4f5f6" media="(prefers-color-scheme: light)" data-theme="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2715%27%20fill%3D%27%23303a8a%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2738%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3E%D0%9A%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css?v=amber65">
+<script src="assets/theme-init.js"></script>
+<script src="assets/reveal-init.js"></script>
+<script src="assets/theme.js?v=amber51" defer></script>
+<script src="assets/reveal.js?v=amber6" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Проверка контрагента",
+  "description": "Введите ФИО и дату рождения — бот и мини-приложение в Telegram проверяют 28 открытых государственных источников и присылают выжимку, полный отчёт — PDF по кнопке.",
+  "url": "https://maksim-kolchanov.github.io/case-kontragent.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Telegram",
+  "author": {
+    "@type": "Person",
+    "name": "Максим Колчанов",
+    "url": "https://maksim-kolchanov.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что проверяет бот?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "28 открытых государственных источников. Среди находок — банкротство, дисквалификация руководителя (суд лишил права руководить компанией), адрес массовой регистрации (по нему зарегистрировано много фирм), исполнительные производства (долги у приставов)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что если какой-то реестр не ответил?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "В отчёте стоит «не проверено», а не «чисто». Это не одно и то же."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Когда проверять вторую сторону?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "До аванса. После того как деньги уже ушли, проверка мало что меняет."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Это официальный документ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Отчёт носит информационный характер, не является официальным документом и не заменяет юридическую консультацию."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти к содержимому</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Колчанов М.С<span>.</span></a>
+    <div class="topbar-right">
+      <nav class="topnav" aria-label="Основная навигация">
+      <a href="index.html#projects">Проекты</a>
+      <a href="index.html#approach">Как работаю</a>
+      <a href="index.html#contact">Контакты</a>
+      <a href="index.html#faq">Вопросы</a>
+    </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Переключить тему">
+        <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.2 8.2 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="case-head">
+  <div class="wrap">
+    <a class="back" href="index.html#projects">← все проекты</a>
+    <h1>Проверка контрагента</h1>
+    <p class="sub">Бот и мини-приложение в Telegram: отчёт о второй стороне сделки по 28 открытым государственным источникам</p>
+  </div>
+</section>
+
+<div class="wrap case-body">
+  <div class="case-text">
+<p>Проверка контрагента — это проверка второй стороны сделки: продавца, покупателя или его представителя. Бот собирает сведения из 28 открытых государственных источников, сводит их в один документ и объясняет находки простым языком: банкротство, дисквалификация руководителя (суд лишил права руководить компанией), адрес массовой регистрации (по нему зарегистрировано много фирм), исполнительные производства (долги у приставов).</p>
+<p>Отдельно слежу за формулировками. Если какой-то реестр не ответил, в отчёте стоит «не проверено», а не «чисто». Это не одно и то же, и разница стоит денег.</p>
+<p>Отчёт носит информационный характер, содержит сведения источников на дату запроса, не является официальным документом и не заменяет юридическую консультацию.</p>
+<p class="case-cta"><a class="btn" href="https://t.me/KontragentProverkaBot" target="_blank" rel="noopener">Проверить контрагента</a></p>
+<div class="why-block"><span class="why-label">Зачем</span><p>Проверять вторую сторону лучше до аванса. Ручная проверка по десятку сайтов может занять час и всё равно выйдет неполной — поэтому я сделал бота, который собирает всё в один отчёт.</p></div>
+<h2 class="how-title">Как это работает</h2>
+<ol class="case-steps">
+  <li>Вводите ФИО и дату рождения (паспорт и ИНН — по желанию, для точности поиска).</li>
+  <li>Бот собирает сведения из 28 открытых государственных источников.</li>
+  <li>Сводит их в один документ и объясняет находки простым языком.</li>
+  <li>Присылает выжимку в Telegram; полный отчёт — PDF по кнопке.</li>
+</ol>
+<h2 class="how-title">Частые вопросы</h2>
+<div class="faq">
+  <details class="faq-item"><summary>Что проверяет бот?</summary><div class="faq-a"><p>28 открытых государственных источников. Среди находок — банкротство, дисквалификация руководителя (суд лишил права руководить компанией), адрес массовой регистрации (по нему зарегистрировано много фирм), исполнительные производства (долги у приставов).</p></div></details>
+  <details class="faq-item"><summary>Что если какой-то реестр не ответил?</summary><div class="faq-a"><p>В отчёте стоит «не проверено», а не «чисто». Это не одно и то же.</p></div></details>
+  <details class="faq-item"><summary>Когда проверять вторую сторону?</summary><div class="faq-a"><p>До аванса. После того как деньги уже ушли, проверка мало что меняет.</p></div></details>
+  <details class="faq-item"><summary>Это официальный документ?</summary><div class="faq-a"><p>Нет. Отчёт носит информационный характер, не является официальным документом и не заменяет юридическую консультацию.</p></div></details>
+</div>
+  </div>
+  <aside class="case-side">
+    <div class="side-block">
+      <h3>Факты</h3>
+      <div class="row"><span class="k">где найти</span><span>Telegram: бот и мини-приложение</span></div>
+      <div class="row"><span class="k">откуда данные</span><span>28 открытых государственных источников</span></div>
+      <div class="row"><span class="k">результат</span><span>выжимка в Telegram, полный отчёт — PDF по кнопке</span></div>
+      <div class="row"><span class="k">статус</span><span>работает</span></div>
+    </div>
+    <div class="side-block">
+      <h3>Технологии</h3>
+      <div class="chips">
+<span class="chip">Python</span><span class="chip">Telegram Bot API</span><span class="chip">PDF-генерация</span>      </div>
+    </div>
+    <div class="side-block">
+      <h3>Ссылка</h3>
+      <a class="btn" href="https://t.me/KontragentProverkaBot" target="_blank" rel="noopener">@KontragentProverkaBot</a>
+    </div>
+  </aside>
+</div>
+</main>
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="sfoot-grid">
+      <div class="sfoot-col">
+        <a class="sfoot-brand" href="index.html">Колчанов М.С<span>.</span></a>
+        <a class="ext" href="https://t.me/lch212" target="_blank" rel="noopener">Telegram @lch212</a>
+        <a class="ext" href="https://max.ru/id594702626125_biz" target="_blank" rel="noopener">MAX · мой канал</a>
+      </div>
+      <div class="sfoot-col">
+        <div class="sfoot-title">Проекты</div>
+        <a href="case-egrn.html">ОТЧЁТ ЕГРН</a>
+        <a href="case-skan-ekspert.html">Скан.Эксперт</a>
+        <a href="case-kontragent.html">Проверка контрагента</a>
+        <a href="case-agentpro.html">АГЕНТ.PRO</a>
+      </div>
+      <div class="sfoot-col">
+        <div class="sfoot-title">Разделы</div>
+        <a href="index.html#projects">Проекты</a>
+        <a href="index.html#approach">Как работаю</a>
+      <a href="index.html#contact">Контакты</a>
+      <a href="index.html#faq">Вопросы</a>
+      </div>
+      <div class="sfoot-col">
+        <div class="sfoot-title">Документы</div>
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="privacy.html#cookies">Локальное хранилище</a>
+      </div>
+    </div>
+    <div class="sfoot-legal">
+      <div>© 2026 ИП Колчанов Максим Сергеевич · ИНН 594702626125 · ОГРНИП 325665800261014</div>
+      <div>Информация на сайте носит справочный характер и не является публичной офертой.</div>
+      <div>Telegram, MAX, YooKassa, GitHub и иные упомянутые названия — товарные знаки их правообладателей; ИП Колчанов М.С. не аффилирован с ними.</div>
+      <div class="sfoot-made">Сделано с помощью ИИ-агента: HTML + CSS, без конструкторов — <a href="https://github.com/Maksim-Kolchanov/maksim-kolchanov.github.io" target="_blank" rel="noopener">репозиторий</a></div>
+    </div>
+  </div>
+</footer>
+<div class="contact-fab" id="contact-fab">
+  <div class="contact-fab-panel" id="contact-fab-panel" hidden>
+    <p>Напишите — отвечу сам.</p>
+    <a class="contact-fab-link" href="https://t.me/lch212" target="_blank" rel="noopener">Telegram <small>@lch212</small></a>
+    <a class="contact-fab-link" href="https://max.ru/id594702626125_biz" target="_blank" rel="noopener">MAX <small>мой канал</small></a>
+  </div>
+  <button class="contact-fab-toggle" type="button" aria-expanded="false" aria-controls="contact-fab-panel" aria-label="Связаться со мной">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H7l-4 3V11.5A8.5 8.5 0 0 1 11.5 3h1A8.5 8.5 0 0 1 21 11.5z"/><path d="M8.5 10h7M8.5 13.5h4.5"/></svg>
+    Связаться
+  </button>
+</div>
+<div class="cookie-bar" id="cookie-bar" role="region" aria-label="Уведомление о локальном хранилище браузера" hidden>
+  <p>Сайт не использует файлы cookie и сторонние трекеры. В локальном хранилище браузера сохраняются только выбранная тема и отметка об этом уведомлении. <a href="privacy.html">Политика конфиденциальности</a></p>
+  <button class="btn" type="button" id="cookie-accept">Понятно</button>
+</div>
+<script src="assets/site.js?v=amber31" defer></script>
+</body>
+</html>
