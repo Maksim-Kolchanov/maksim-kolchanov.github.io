@@ -1,0 +1,17 @@
+# локальные секреты и окружения
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# служебный мусор ОС/редакторов
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/

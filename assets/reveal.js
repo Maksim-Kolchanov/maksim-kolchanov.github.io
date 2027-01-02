@@ -7,7 +7,7 @@
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { root.classList.remove('reveal-ready'); return; }
 
   var selector = [
-    '.section-head', '.group-head', '.chips', '.tools-note', '.library-strip',
+    '.section-head', '.group-head', '.chips',
     '.card', '.principle', '.refusal', '.approach-note', '.workspace',
     '.faq-item', '.contact-tile', '.c-row', '.contact-factsline',
     '.case-head > *', '.case-text > *', '.case-side', '.policy .wrap > *'
@@ -15,7 +15,7 @@
   var items = Array.prototype.slice.call(document.querySelectorAll(selector));
   if (!items.length) { root.classList.remove('reveal-ready'); return; }
 
-  // Каскад: задержка по порядку внутри своей группы (не более 6 шагов).
+  // Каскад: задержка по порядку внутри своей группы (не более 4 шагов).
   items.forEach(function (el) {
     var parent = el.parentElement;
     if (!parent) return;

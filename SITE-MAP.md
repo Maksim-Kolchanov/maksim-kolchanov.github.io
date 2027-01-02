@@ -15,8 +15,8 @@
 | `privacy.html` | политика конфиденциальности | Политика конфиденциальности | 12 разделов (`#data` … `#contacts`) | WebPage, `index,follow` |
 | `404.html` | страница не найдена | Страница не найдена | — | нет, `noindex` |
 
-Служебные: `robots.txt`, `sitemap.xml` (6 URL, lastmod 2027-01-02), `llms.txt`, `site.webmanifest`, `.nojekyll`, `README.md`, `SITE-MAP.md`.
-Ассеты: `assets/style.css` (`v=amber70`), `theme-init.js`, `theme.js` (`v=amber51`, на всех страницах кроме `404.html`), `reveal-init.js` (`v=2`), `reveal.js` (`v=amber7`), `site.js` (`v=amber33`), `img/` (включая `icon-192.png`, `icon-512.png`), `og/`.
+Служебные: `robots.txt`, `sitemap.xml` (6 URL, lastmod 2027-01-02), `llms.txt`, `site.webmanifest`, `scripts/check_site.py`, `.github/workflows/check.yml`, `.gitignore`, `.gitattributes`, `.editorconfig`, `.nojekyll`, `README.md`, `SITE-MAP.md`.
+Ассеты: `assets/style.css` (`v=amber71`), `theme-init.js`, `theme.js` (`v=amber51`, на всех страницах кроме `404.html`), `reveal-init.js` (`v=3`), `reveal.js` (`v=amber8`), `site.js` (`v=amber34`), `assets/favicon.svg`, `img/` (включая `icon-192.png`, `icon-512.png`), `og/`.
 
 ## 2. Главная сверху вниз
 
@@ -117,7 +117,7 @@
 - Внутренние якоря: все резолвятся; дублей `id` нет.
 - SEO: у всех страниц `title`/`description`/canonical, OG/Twitter; на 4 кейсах и политике — `BreadcrumbList`; на главной — `ProfilePage`; `site.webmanifest` и иконки 192/512.
 - Движение: hero 0,5 с, появление блоков 0,3–0,34 с, шаг 30 мс; переходы страниц View Transitions 180 мс; FAQ раскрывается плавно 0,24 с; стрелка ↗ у строк контактов и подчёркивание ссылок подвала анимированы 0,16–0,2 с; портрет следует за курсором (до 6 px), фото рабочего места — параллакс ±8 px; стрелка «листайте вниз» пульсирует и скрывается после 80 px; `prefers-reduced-motion` всё отключает. Кнопка «Связаться» видна на десктопе и мобильном, скрывается у контактов/FAQ/подвала.
-- CSS: скобки 768 / 768.
+- CSS: скобки 706 / 706; автопроверка — `python3 scripts/check_site.py` и GitHub Actions.
 
 ## 7. План (сказано 29.12.2026)
 

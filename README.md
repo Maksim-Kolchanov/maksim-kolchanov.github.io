@@ -53,15 +53,21 @@
 ├── site.webmanifest
 ├── SITE-MAP.md
 ├── README.md
-└── assets/
-    ├── style.css          # стили и обе темы (CSS-переменные)
-    ├── theme-init.js      # устанавливает тему до первой отрисовки
-    ├── theme.js           # переключатель тёмной/светлой темы
-    ├── reveal-init.js     # готовит класс reveal-ready до отрисовки
-    ├── reveal.js          # появление карточек при скролле
-    ├── site.js            # уведомление о локальном хранилище и плавающая кнопка «Связаться»
-    ├── img/               # портрет, рабочее место, apple-touch-icon, icon-192/512
-    └── og/                # OG-обложки 1200×630 для главной и 4 кейсов
+├── site.webmanifest
+├── assets/
+│   ├── style.css          # стили и обе темы (CSS-переменные)
+│   ├── favicon.svg        # иконка вкладки
+│   ├── theme-init.js      # устанавливает тему до первой отрисовки
+│   ├── theme.js           # переключатель тёмной/светлой темы
+│   ├── reveal-init.js     # готовит класс reveal-ready до отрисовки
+│   ├── reveal.js          # появление блоков при скролле
+│   ├── site.js            # cookie-бар, меню «Связаться», счётчики, parallax, ripple
+│   ├── img/               # портрет, рабочее место, apple-touch-icon, icon-192/512
+│   └── og/                # OG-обложки 1200×630 для главной и 4 кейсов
+├── scripts/
+│   └── check_site.py      # статические проверки (ссылки, meta, JSON-LD, FAQ, manifest)
+└── .github/workflows/
+    └── check.yml          # CI: check_site.py на каждый push/PR
 ```
 
 ## Что уже есть на сайте
@@ -83,6 +89,14 @@ python -m http.server 8000
 
 Затем открыть <http://localhost:8000/>. Сборка не нужна — все страницы готовы к открытию.
 
+## Проверка
+
+```bash
+python3 scripts/check_site.py
+```
+
+Скрипт проверяет обязательные файлы, внутренние ссылки и якоря, дубли `id`, `title`/`description`, JSON-LD и совпадение FAQ с видимым текстом, manifest, sitemap/robots, `alt`/размеры картинок, `rel="noopener"`, баланс скобок CSS и единые версии подключаемых файлов. То же запускается в GitHub Actions (`.github/workflows/check.yml`) на каждый push и pull request.
+
 ## Публикация
 
 Сайт раздаётся через **GitHub Pages** из ветки `main` (корень репозитория). После пуша в `main` Pages пересобирается автоматически (обычно 30–60 секунд).
@@ -102,8 +116,8 @@ gh api repos/Maksim-Kolchanov/maksim-kolchanov.github.io/pages/builds/latest \
 
 Важно помнить:
 
-- GitHub Pages кэширует HTML (`Cache-Control: max-age=600`). Для проверки сразу после сборки открывайте ссылку с параметром сброса кэша, например `/?v=amber70`, или обновляйте страницу через `Ctrl+F5`.
-- При изменении `assets/style.css` поднимайте версию в ссылке на стили **на всех страницах** (`assets/style.css?v=amber70` → следующая) — иначе браузеры какое-то время будут брать старый файл из кэша. Сейчас `style.css?v=amber70` на всех 7 страницах; JS-версии: `site.js?v=amber33`, `theme.js?v=amber51` (кроме `404.html`), `reveal.js?v=amber7`, `reveal-init.js?v=2`.
+- GitHub Pages кэширует HTML (`Cache-Control: max-age=600`). Для проверки сразу после сборки открывайте ссылку с параметром сброса кэша, например `/?v=amber71`, или обновляйте страницу через `Ctrl+F5`.
+- При изменении `assets/style.css` поднимайте версию в ссылке на стили **на всех страницах** (`assets/style.css?v=amber71` → следующая) — иначе браузеры какое-то время будут брать старый файл из кэша. Сейчас `style.css?v=amber71` на всех 7 страницах; JS-версии: `site.js?v=amber34`, `theme.js?v=amber51` (кроме `404.html`), `reveal.js?v=amber8`, `reveal-init.js?v=3`.
 - Тексты на страницах и данные в JSON-LD (`FAQPage`, `SoftwareApplication`) должны совпадать: меняете видимый вопрос или ответ — обновите и разметку, и `meta`/OG-описания, и `llms.txt`.
 - Цифры, цены и статусы проектов нужно сверять с живыми сервисами. Если меняется цена или состав услуги — обновите карточку на главной, кейс, JSON-LD, `llms.txt` и OG-обложку в `assets/og/`.
 - OG-обложки — 1200×630 PNG в `assets/og/` (главная и 4 кейса); при изменении текста на обложке проверяйте, что он не обрезан.
