@@ -15,8 +15,8 @@
 | `privacy.html` | политика конфиденциальности | Политика конфиденциальности | 12 разделов (`#data` … `#contacts`) | WebPage, `index,follow` |
 | `404.html` | страница не найдена | Страница не найдена | — | нет, `noindex` |
 
-Служебные: `robots.txt`, `sitemap.xml` (6 URL, lastmod 2027-01-02), `llms.txt`, `.nojekyll`, `README.md`, `SITE-MAP.md`.
-Ассеты: `assets/style.css` (`v=amber67`), `theme-init.js`, `theme.js` (`v=amber51`, на всех страницах кроме `404.html`), `reveal-init.js`, `reveal.js` (`v=amber6`), `site.js` (`v=amber31`), `img/`, `og/`.
+Служебные: `robots.txt`, `sitemap.xml` (6 URL, lastmod 2027-01-02), `llms.txt`, `site.webmanifest`, `.nojekyll`, `README.md`, `SITE-MAP.md`.
+Ассеты: `assets/style.css` (`v=amber68`), `theme-init.js`, `theme.js` (`v=amber51`, на всех страницах кроме `404.html`), `reveal-init.js`, `reveal.js` (`v=amber7`), `reveal-init.js` (`v=2`), `site.js` (`v=amber31`), `img/` (включая `icon-192.png`, `icon-512.png`), `og/`.
 
 ## 2. Главная сверху вниз
 
@@ -115,6 +115,8 @@
 - FAQ JSON-LD совпадает с видимым текстом FAQ на всех 5 страницах.
 - Внешние ссылки: 13 из 13 отвечают 200 (у `сканэксперт.online` — по IDN-адресу).
 - Внутренние якоря: все резолвятся; дублей `id` нет.
+- SEO: у всех страниц `title`/`description`/canonical, OG/Twitter; на 4 кейсах и политике — `BreadcrumbList`; на главной — `ProfilePage`; `site.webmanifest` и иконки 192/512.
+- Движение: hero 0,5 с, появление блоков 0,3–0,34 с, шаг каскада 30 мс; `prefers-reduced-motion` отключает анимации.
 - CSS: скобки 729 / 729.
 
 ## 7. План (сказано 29.12.2026)

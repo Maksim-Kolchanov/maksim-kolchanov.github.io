@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Максим Колчанов">
+<link rel="manifest" href="site.webmanifest">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>ОТЧЁТ ЕГРН — бот и мини-приложение в Telegram и MAX | Максим Колчанов</title>
-<meta name="description" content="Присылаете адрес или кадастровый номер — бот находит объект, считает стоимость отчёта, принимает оплату и присылает информационный отчёт по данным реестра в чат (не официальная выписка ЕГРН).">
+<meta name="description" content="ОТЧЁТ ЕГРН — бот в Telegram и MAX: информационный отчёт по адресу или кадастровому номеру, цена до оплаты, готовый отчёт в чат.">
 <meta property="og:title" content="ОТЧЁТ ЕГРН — Максим Колчанов">
-<meta property="og:description" content="Присылаете адрес или кадастровый номер — бот находит объект, считает стоимость отчёта, принимает оплату и присылает информационный отчёт по данным реестра в чат (не официальная выписка ЕГРН).">
+<meta property="og:description" content="ОТЧЁТ ЕГРН — бот в Telegram и MAX: информационный отчёт по адресу или кадастровому номеру, цена до оплаты, готовый отчёт в чат.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Максим Колчанов — недвижимость и сервисы">
 <meta property="og:locale" content="ru_RU">
@@ -19,18 +21,18 @@
 <meta property="og:image:alt" content="ОТЧЁТ ЕГРН — бот и мини-приложение для заказа отчётов ЕГРН в Telegram и MAX">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ОТЧЁТ ЕГРН — Максим Колчанов">
-<meta name="twitter:description" content="Присылаете адрес или кадастровый номер — бот находит объект, считает стоимость отчёта, принимает оплату и присылает информационный отчёт по данным реестра в чат (не официальная выписка ЕГРН).">
+<meta name="twitter:description" content="ОТЧЁТ ЕГРН — бот в Telegram и MAX: информационный отчёт по адресу или кадастровому номеру, цена до оплаты, готовый отчёт в чат.">
 <meta name="twitter:image" content="https://maksim-kolchanov.github.io/assets/og/og-egrn.png">
 <link rel="canonical" href="https://maksim-kolchanov.github.io/case-egrn.html">
 <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)" data-theme="dark">
 <meta name="theme-color" content="#f4f5f6" media="(prefers-color-scheme: light)" data-theme="light">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2715%27%20fill%3D%27%23303a8a%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2738%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3E%D0%9A%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2715%27%20fill%3D%27%23145f9c%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2738%27%20text-anchor%3D%27middle%27%20fill%3D%27%23ffffff%27%3E%D0%9A%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=amber67">
+<link rel="stylesheet" href="assets/style.css?v=amber68">
 <script src="assets/theme-init.js"></script>
-<script src="assets/reveal-init.js"></script>
+<script src="assets/reveal-init.js?v=2"></script>
 <script src="assets/theme.js?v=amber51" defer></script>
-<script src="assets/reveal.js?v=amber6" defer></script>
+<script src="assets/reveal.js?v=amber7" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,6 +97,32 @@
         "@type": "Answer",
         "text": "Нет. Бот готовит информационный отчёт по данным реестра на дату запроса; это не официальная выписка ЕГРН и не государственная услуга. Если банку или нотариусу нужна официальная выписка с подписью Росреестра, её заказывают на Госуслугах или в МФЦ."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://maksim-kolchanov.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Проекты",
+      "item": "https://maksim-kolchanov.github.io/#projects"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ОТЧЁТ ЕГРН",
+      "item": "https://maksim-kolchanov.github.io/case-egrn.html"
     }
   ]
 }
