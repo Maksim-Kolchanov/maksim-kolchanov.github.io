@@ -1828,3 +1828,13 @@ html.theme-switching *{
 /* v36 · якоря разделов не уезжают под липкую шапку */
 main section[id]{scroll-margin-top:96px}
 @media (max-width:720px){main section[id]{scroll-margin-top:116px}}
+
+/* v37 · юридический блок подвала — по центру, симметрично странице */
+.sfoot-legal{ display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center; }
+.sfoot-legal > div{ max-width:96ch; margin:0; }
+.sfoot-legal > div + div{ margin-top:0; }
+.sfoot-legal .sfoot-made{ margin-top:2px; }
+@media (max-width:720px){
+  .sfoot-legal{ align-items:center; text-align:center; }
+  .sfoot-legal > div{ max-width:none; }
+}
