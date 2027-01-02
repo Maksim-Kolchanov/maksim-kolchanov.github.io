@@ -1824,3 +1824,7 @@ html.theme-switching *{
 .sfoot-legal{ display:block; }
 .sfoot-legal > div{ grid-column:auto; max-width:none; }
 .sfoot-legal > div + div{ margin-top:8px; }
+
+/* v36 · якоря разделов не уезжают под липкую шапку */
+main section[id]{scroll-margin-top:96px}
+@media (max-width:720px){main section[id]{scroll-margin-top:116px}}
