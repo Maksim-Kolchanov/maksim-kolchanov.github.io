@@ -85,24 +85,28 @@
     } else { fallback(); done(); }
   });
 
-  // hide contact FAB while footer is visible
+  // hide contact FAB when contact/FAQ/footer is visible (no overlap with lists/legal text)
   (function () {
     var fab = document.getElementById('contact-fab');
-    var foot = document.querySelector('.sitefoot');
-    if (!fab || !foot) return;
-    if ('IntersectionObserver' in window) {
-      var fabHideObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          fab.classList.toggle('is-hidden', entry.isIntersecting);
-          if (entry.isIntersecting) {
-            var p = document.getElementById('contact-fab-panel');
-            var t = fab.querySelector('.contact-fab-toggle');
-            if (p && !p.hidden) { p.hidden = true; if (t) t.setAttribute('aria-expanded', 'false'); }
-          }
-        });
-      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
-      fabHideObserver.observe(foot);
-    }
+    if (!fab) return;
+    var zones = [document.getElementById('contact'), document.getElementById('faq'), document.querySelector('.sitefoot')].filter(Boolean);
+    if (!zones.length || !('IntersectionObserver' in window)) return;
+    var state = new Map();
+    var closePanel = function () {
+      var p = document.getElementById('contact-fab-panel');
+      var t = fab.querySelector('.contact-fab-toggle');
+      if (p && !p.hidden) { p.hidden = true; if (t) t.setAttribute('aria-expanded', 'false'); }
+    };
+    var apply = function () {
+      var hide = zones.some(function (z) { return state.get(z); });
+      fab.classList.toggle('is-hidden', hide);
+      if (hide) closePanel();
+    };
+    var fabHideObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) { state.set(entry.target, entry.isIntersecting); });
+      apply();
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
+    zones.forEach(function (z) { fabHideObserver.observe(z); });
   })();
 
 /* ── премиальный слой: подсветка карточек за курсором, счётчики, ──

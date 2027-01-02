@@ -1471,7 +1471,7 @@ section.block{ padding: var(--section-pad) 0; position:relative; }
   white-space:normal; overflow:visible; text-overflow:clip;
 }
 @media (min-width:1024px){
-  .contact-fab{ display:none; }
+  .contact-fab{ display:flex; right:24px; bottom:24px; }
 }
 
 /* ==================================================================
@@ -1836,3 +1836,5 @@ main section[id]{scroll-margin-top:96px}
   .sfoot-legal{ align-items:center; text-align:center; }
   .sfoot-legal > div{ max-width:none; }
 }
+
+/* v39 · кнопка «Связаться» снова видна на десктопе (скрывается у подвала) */
