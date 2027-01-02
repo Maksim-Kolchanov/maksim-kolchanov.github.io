@@ -203,3 +203,65 @@
   }, { passive: true });
 })();
 })();
+
+
+  // hero-cue: скрывается после начала прокрутки
+  (function () {
+    var cue = document.querySelector('.hero-cue');
+    if (!cue) return;
+    var onScroll = function () { cue.classList.toggle('is-hidden', window.scrollY > 80); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  // лёгкий параллакс портрета за курсором (только desktop + без reduce)
+  (function () {
+    if (!window.matchMedia) return;
+    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var hero = document.querySelector('.hero');
+    var inner = hero && hero.querySelector('.portrait-inner');
+    if (!hero || !inner) return;
+    var tx = 0, ty = 0, raf = null;
+    var apply = function () {
+      inner.style.setProperty('--portrait-x', tx.toFixed(1) + 'px');
+      inner.style.setProperty('--portrait-y', ty.toFixed(1) + 'px');
+      raf = null;
+    };
+    hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      var nx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      var ny = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      tx = Math.max(-1, Math.min(1, nx)) * 6;
+      ty = Math.max(-1, Math.min(1, ny)) * 4;
+      if (!raf) raf = requestAnimationFrame(apply);
+    }, { passive: true });
+    hero.addEventListener('pointerleave', function () {
+      tx = 0; ty = 0;
+      if (!raf) raf = requestAnimationFrame(apply);
+    });
+  })();
+
+  // параллакс фото рабочего места при прокрутке
+  (function () {
+    if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: no-preference)').matches) return;
+    var ws = document.querySelector('.workspace');
+    if (!ws) return;
+    var ticking = false;
+    var update = function () {
+      ticking = false;
+      var r = ws.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > window.innerHeight + 100) return;
+      var d = (r.top + r.height / 2 - window.innerHeight / 2) / (window.innerHeight / 2 + r.height / 2);
+      d = Math.max(-1, Math.min(1, d));
+      var max = Math.min(8, r.height * 0.03);
+      ws.style.setProperty('--ws-y', (d * max).toFixed(1) + 'px');
+    };
+    var onScroll = function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    update();
+  })();
